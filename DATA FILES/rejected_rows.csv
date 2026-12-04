@@ -1,0 +1,614 @@
+order_id,order_date,ship_date,customer_id,customer_name,email,phone,city,product,category,quantity,unit_price,discount,payment_mode,sale_type,delivery_status,rating,payment_channel,price_imputed,discount_assumed_zero,reject_reason
+ORD106168,2024-08-11,2024-08-14,C3877,Naveen Mohan,naveen.mohan60@outlook.com,8836051200,Chennai,Green Tea,Beverages,,260.14,0.0,Card,Direct Sales,Delivered,4.0,Online,True,False,missing_quantity
+ORD102738,2025-08-27,2025-08-29,C2787,Karthik Sundar,karthik.sundar26@outlook.com,7469033998,Madurai,Cooking Oil,Grocery,,169.12,0.0,Cash,Online,Delivered,4.0,Cash,False,False,missing_quantity
+ORD107641,,2024-01-29,C2653,Ravi Kumar,ravi.kumar28@outlook.com,6486756142,Tiruchirappalli,Fruit Juice,Beverages,4.0,115.26,0.1,UPI,Online,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD106895,,2025-03-17,C2842,Sowmya Mohan,sowmya.mohan11@outlook.com,6653708107,Tirunelveli,Fruit Juice,Beverages,14.0,111.98,0.0,Cash,Direct Sales,Returned,3.0,Cash,False,False,missing_or_invalid_order_date
+ORD110037,2025-04-17,2025-04-19,C3317,Sowmya Nathan,sowmya.nathan52@outlook.com,8845179906,Tiruchirappalli,Soap Pack,Personal Care,,115.3,0.0,Net Banking,Online,Returned,,Online,False,False,missing_quantity
+ORD101365,2024-01-13,2024-01-17,C3769,Bala Nathan,bala.nathan91@gmail.com,6881628500,Coimbatore,Plastic Mat,Household,-5.0,165.29,0.2,Cash,Direct Sales,Delivered,4.0,Cash,False,False,invalid_quantity
+ORD104364,2025-03-09,2025-03-11,C3192,Ravi Raj,ravi.raj19@yahoo.com,9357153710,Vellore,Face Wash,Personal Care,,160.2,0.1,Net Banking,Wholesaler,Delivered,3.0,Online,False,False,missing_quantity
+ORD105217,,2024-02-22,C2383,Manoj Devi,manoj.devi2@gmail.com,7355420796,Erode,Toothpaste,Personal Care,13.0,92.66,0.05,Net Banking,Direct Sales,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD104543,2025-06-03,2025-06-07,C3066,Arun Kumar,arun.kumar5@yahoo.com,9035515377,Coimbatore,Soap Pack,Personal Care,-1.0,126.55,0.05,UPI,Direct Sales,Delivered,3.0,Online,False,False,invalid_quantity
+ORD104542,2025-02-01,2025-02-07,C3174,Lakshmi Pandian,lakshmi.pandian20@gmail.com,8474459709,Chennai,Detergent,Household,9999.0,214.37,0.2,UPI,Wholesaler,Delivered,4.0,Online,False,False,invalid_quantity
+ORD110036,2024-01-22,2024-01-24,C1180,Bala Iyer,bala.iyer41@outlook.com,8920218061,Erode,Cooking Oil,Grocery,9999.0,151.46,0.05,Cash,Wholesaler,Delivered,5.0,Cash,False,False,invalid_quantity
+ORD108271,,2024-03-21,C2675,Gowtham Krishnan,gowtham.krishnan96@gmail.com,7208966759,Chennai,Plastic Mat,Household,9.0,190.85,0.2,Net Banking,Online,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD109733,2025-06-08,2025-06-15,C3431,Ravi Raj,,8257707618,Vellore,Groundnut Oil,Grocery,0.0,197.37,0.05,Cash,Direct Sales,Delivered,,Cash,False,False,invalid_quantity
+ORD106328,,2025-11-28,C3746,Anitha Pandian,anitha.pandian33@outlook.com,8062491190,Chennai,Carpet Roll,Furnishing,9.0,897.5,0.05,Net Banking,Online,Delivered,,Online,False,False,missing_or_invalid_order_date
+ORD108882,,2025-11-03,C3654,Arun Iyer,arun.iyer33@outlook.com,7850389089,Erode,Groundnut Oil,Grocery,8.0,174.23,0.05,Cash,Online,Shipped,3.0,Cash,False,False,missing_or_invalid_order_date
+ORD104096,2025-06-12,2025-06-19,C2396,Ravi Nathan,ravi.nathan14@yahoo.com,8867916680,Tiruchirappalli,Shampoo,Personal Care,9999.0,190.52,0.1,Card,Direct Sales,Delivered,3.0,Online,False,False,invalid_quantity
+ORD103979,2024-11-13,2024-11-16,C1775,Deepa Iyer,deepa.iyer93@outlook.com,6241993085,Chennai,Silk Fabric,Furnishing,19.0,592.11,1.5,Cash,Direct Sales,Cancelled,3.0,Cash,False,False,invalid_discount
+ORD102172,2024-09-28,2024-09-30,C3485,Gowtham Mohan,gowtham.mohan91@yahoo.com,7807995506,Chennai,Floor Cleaner,Household,,152.77,0.0,UPI,Direct Sales,Delivered,2.0,Online,False,False,missing_quantity
+ORD105768,2024-03-01,2024-03-07,C3175,Lakshmi Mohan,lakshmi.mohan25@gmail.com,8727649528,Erode,Cooking Oil,Grocery,,144.38,0.05,Net Banking,Direct Sales,Pending,5.0,Online,False,False,missing_quantity
+ORD105747,2024-06-16,2024-06-20,C1351,Meena Sundar,meena.sundar40@yahoo.com,7426295950,Coimbatore,Cotton Fabric,Furnishing,,288.47,0.2,Cash,Direct Sales,Delivered,5.0,Cash,False,False,missing_quantity
+ORD104705,2031-05-14,,C3727,Karthik Krishnan,karthik.krishnan89@outlook.com,7079530694,Salem,Cotton Fabric,Furnishing,14.0,313.8,0.1,UPI,Direct Sales,Cancelled,4.0,Online,False,False,order_date_out_of_range
+ORD109845,,2025-08-01,C2222,Manoj Nathan,manoj.nathan92@outlook.com,6823587063,Salem,Groundnut Oil,Grocery,14.0,188.69,0.1,UPI,Direct Sales,Delivered,5.0,Online,True,False,missing_or_invalid_order_date
+ORD110153,2025-09-12,2025-09-13,C1742,Naveen Pandian,naveen.pandian39@gmail.com,9605369693,Erode,Cooking Oil,Grocery,9999.0,159.56,0.2,UPI,Direct Sales,Delivered,4.0,Online,False,False,invalid_quantity
+ORD101781,2024-02-18,2024-02-20,C3326,Deepa Raj,deepa.raj12@yahoo.com,9666695431,Chennai,Turmeric Powder,Grocery,9999.0,81.51,0.0,Online (unspecified),Online,Delivered,4.0,Online,False,False,invalid_quantity
+ORD100247,2031-05-14,,C3491,Vijay Raj,vijay.raj83@gmail.com,8225060523,Salem,Wheat Flour,Grocery,18.0,56.82,0.1,UPI,Online,Delivered,3.0,Online,False,False,order_date_out_of_range
+ORD101398,2025-09-04,2025-09-05,C3272,Vijay Iyer,vijay.iyer17@outlook.com,6725769999,Chennai,Plastic Mat,Household,,197.99,0.05,Card,Online,Delivered,4.0,Online,False,False,missing_quantity
+ORD102933,2024-06-26,2024-07-03,C2181,Manoj Raj,manoj.raj88@gmail.com,9912681504,Madurai,Wheat Flour,Grocery,9999.0,56.8,0.0,Cash,Direct Sales,Delivered,4.0,Cash,False,False,invalid_quantity
+ORD111120,2025-12-02,2025-12-04,C3948,Suresh Pandian,suresh.pandian58@outlook.com,8379228173,Madurai,Groundnut Oil,Grocery,9999.0,184.22,0.15,Net Banking,Online,Delivered,5.0,Online,False,False,invalid_quantity
+ORD101791,2024-10-29,2024-11-03,C1484,Kavya Kumar,kavya.kumar41@gmail.com,8413916766,Chennai,Coffee Powder,Beverages,9999.0,340.04,0.0,Cash,Direct Sales,Delivered,4.0,Cash,False,False,invalid_quantity
+ORD106321,2024-06-03,2024-06-04,C2697,Lakshmi Sundar,lakshmi.sundar73@outlook.com,7155104409,Tiruchirappalli,Floor Cleaner,Household,0.0,147.43,0.05,Cash,Direct Sales,Delivered,4.0,Cash,False,False,invalid_quantity
+ORD104179,2024-09-02,2024-09-06,C1386,Kavya Nathan,kavya.nathan6@gmail.com,6972917909,Chennai,Cooking Oil,Grocery,,165.15,0.1,UPI,Direct Sales,Delivered,5.0,Online,False,False,missing_quantity
+ORD109644,2024-04-06,2024-04-09,C3246,Harish Devi,harish.devi87@gmail.com,7155016855,Salem,Cooking Oil,Grocery,9999.0,171.11,0.1,Card,Direct Sales,Delivered,4.0,Online,False,False,invalid_quantity
+ORD104748,,2025-04-18,C1353,Priya Selvam,priya.selvam89@gmail.com,9757878342,Vellore,Coffee Powder,Beverages,18.0,334.89,0.05,UPI,Direct Sales,Cancelled,5.0,Online,False,False,missing_or_invalid_order_date
+ORD105927,2024-03-23,2024-03-28,C3592,Arun Nathan,arun.nathan31@outlook.com,7909530841,Chennai,,,9.0,183.68,0.0,Card,Online,Delivered,5.0,Online,False,False,missing_product
+ORD102504,2024-04-02,2024-04-06,C2662,Anitha Raj,anitha.raj11@outlook.com,7399574262,Tiruchirappalli,Carpet Roll,Furnishing,,984.41,0.0,UPI,Wholesaler,Delivered,5.0,Online,False,False,missing_quantity
+ORD102122,2024-01-14,2024-01-15,C2487,Gowtham Pandian,gowtham.pandian33@yahoo.com,9058858701,Chennai,Face Wash,Personal Care,,182.37,0.0,Cash,Wholesaler,Delivered,4.0,Cash,False,False,missing_quantity
+ORD104232,,2024-06-02,C3598,Harish Iyer,harish.iyer53@gmail.com,9667475863,Coimbatore,Soap Pack,Personal Care,11.0,116.03,0.05,Card,Online,Pending,3.0,Online,False,False,missing_or_invalid_order_date
+ORD102886,,2025-11-05,C2292,Suresh Mohan,suresh.mohan45@outlook.com,7711040595,Madurai,Detergent,Household,18.0,209.2,0.0,Card,Online,Delivered,,Online,False,False,missing_or_invalid_order_date
+ORD101673,2024-02-20,2024-02-21,C2660,Manoj Nathan,manoj.nathan76@outlook.com,6030671214,Coimbatore,Fruit Juice,Beverages,,107.83,0.15,Card,Wholesaler,Shipped,3.0,Online,False,False,missing_quantity
+ORD107525,,2024-07-08,C2078,Lakshmi Sundar,lakshmi.sundar63@yahoo.com,7461189069,Erode,Carpet Roll,Furnishing,5.0,874.16,0.0,UPI,Online,Cancelled,5.0,Online,False,False,missing_or_invalid_order_date
+ORD108878,2025-09-22,2025-09-24,C3785,Naveen Kumar,naveen.kumar9@outlook.com,9397698064,Chennai,Turmeric Powder,Grocery,-5.0,78.19,0.1,Cash,Direct Sales,Delivered,,Cash,False,False,invalid_quantity
+ORD102539,2031-05-14,,C2348,Lakshmi Nathan,lakshmi.nathan10@outlook.com,7077294979,Erode,Cooking Oil,Grocery,16.0,152.23,0.15,UPI,Direct Sales,Delivered,2.0,Online,False,False,order_date_out_of_range
+ORD111647,2024-02-02,2024-02-08,C2017,Priya Kumar,priya.kumar25@yahoo.com,6291359662,Chennai,Silk Fabric,Furnishing,9999.0,618.56,0.05,UPI,Direct Sales,Delivered,1.0,Online,False,False,invalid_quantity
+ORD109111,2024-08-15,2024-08-18,C1128,Anitha Raj,anitha.raj41@gmail.com,7983855414,Coimbatore,Cola 2L,Beverages,,87.61,0.05,UPI,Wholesaler,Delivered,3.0,Online,False,False,missing_quantity
+ORD106756,2025-12-23,2025-12-26,C1392,Revathi Krishnan,revathi.krishnan94@outlook.com,6411632579,Tiruchirappalli,Shampoo,Personal Care,,198.82,0.05,UPI,Wholesaler,Pending,4.0,Online,False,False,missing_quantity
+ORD102641,2031-05-14,,C2915,Suresh Raj,suresh.raj52@outlook.com,6222203142,Chennai,Cooking Oil,Grocery,7.0,175.67,0.0,Net Banking,Wholesaler,Delivered,,Online,False,False,order_date_out_of_range
+ORD108385,2024-01-07,2024-01-12,C2355,Meena Selvam,meena.selvam52@yahoo.com,6707377958,Madurai,Face Wash,Personal Care,,179.95,0.0,Cash,Direct Sales,Delivered,5.0,Cash,False,False,missing_quantity
+ORD106446,2024-07-15,2024-07-18,C1654,Revathi Sundar,revathi.sundar76@gmail.com,9203390363,Chennai,,,1.0,196.35,0.1,UPI,Online,Shipped,5.0,Online,False,False,missing_product
+ORD106679,2024-07-25,2024-07-26,C3930,Ravi Nathan,ravi.nathan35@outlook.com,6212544150,Chennai,Shampoo,Personal Care,,213.06,0.05,Net Banking,Direct Sales,Cancelled,5.0,Online,False,False,missing_quantity
+ORD101733,,2024-04-14,C1959,Manoj Devi,manoj.devi60@outlook.com,6308421678,Salem,Coffee Powder,Beverages,3.0,322.38,0.0,UPI,Direct Sales,Cancelled,4.0,Online,False,True,missing_or_invalid_order_date
+ORD108533,2025-06-20,2025-06-21,C2648,Vijay Krishnan,vijay.krishnan75@gmail.com,8675442611,Coimbatore,,,,49.74,0.1,Cash,Online,Delivered,,Cash,False,False,missing_quantity
+ORD103865,2024-03-08,2024-03-12,C1094,Bala Krishnan,bala.krishnan63@outlook.com,8701110386,Coimbatore,Fruit Juice,Beverages,-1.0,108.32,0.0,Net Banking,Wholesaler,Delivered,3.0,Online,False,False,invalid_quantity
+ORD110120,2024-08-22,2024-08-28,C3763,Revathi Sundar,revathi.sundar92@yahoo.com,6540280039,Vellore,Face Wash,Personal Care,,167.86,0.0,UPI,Direct Sales,Delivered,4.0,Online,False,False,missing_quantity
+ORD108228,2024-01-26,2024-01-28,C3256,Sowmya Raj,sowmya.raj5@yahoo.com,7488131320,Chennai,Turmeric Powder,Grocery,,89.67,0.15,UPI,Direct Sales,Delivered,1.0,Online,False,False,missing_quantity
+ORD104430,2024-02-14,2024-02-19,C2723,Harish Selvam,harish.selvam11@yahoo.com,6654975152,Coimbatore,Detergent,Household,,207.18,0.15,UPI,Direct Sales,Pending,1.0,Online,False,False,missing_quantity
+ORD103085,2025-06-21,2025-06-23,C2943,Vijay Iyer,vijay.iyer41@yahoo.com,9446369903,Chennai,Sugar,Grocery,9999.0,44.09,0.1,UPI,Direct Sales,Delivered,4.0,Online,False,False,invalid_quantity
+ORD111513,,2025-02-12,C3726,Ravi Devi,ravi.devi47@outlook.com,6880990604,Madurai,Rubber Mat,Household,11.0,213.28,0.15,Net Banking,Wholesaler,Returned,5.0,Online,False,False,missing_or_invalid_order_date
+ORD100714,2025-12-19,2025-12-26,C2899,Gowtham Pandian,gowtham.pandian19@yahoo.com,9155361436,Coimbatore,Detergent,Household,,235.83,0.05,Net Banking,Wholesaler,Delivered,2.0,Online,False,False,missing_quantity
+ORD102139,2025-01-08,2025-01-10,C2423,Kavya Raj,kavya.raj76@yahoo.com,6919869615,Chennai,Wheat Flour,Grocery,,50.16,0.1,Cash,Direct Sales,Delivered,5.0,Cash,False,False,missing_quantity
+ORD109421,2025-03-27,2025-03-29,C3487,Divya Selvam,divya.selvam64@outlook.com,6665165575,Madurai,Fruit Juice,Beverages,,103.4,0.0,Card,Wholesaler,Delivered,4.0,Online,False,False,missing_quantity
+ORD108301,,2025-09-08,C1983,Naveen Devi,naveen.devi28@outlook.com,6967839379,Salem,Cotton Fabric,Furnishing,19.0,319.73,0.15,Cash,Direct Sales,Pending,4.0,Cash,False,False,missing_or_invalid_order_date
+ORD100002,2024-09-17,2024-09-20,C3154,Suresh Mohan,suresh.mohan35@yahoo.com,6068337188,Coimbatore,Toothpaste,Personal Care,,96.31,0.0,UPI,Online,Cancelled,3.0,Online,False,True,missing_quantity
+ORD103730,,2025-08-16,C1327,Divya Iyer,divya.iyer59@gmail.com,9911600131,Salem,Cola 2L,Beverages,19.0,86.37,0.0,UPI,Online,Delivered,,Online,False,False,missing_or_invalid_order_date
+ORD111084,2025-05-24,2025-05-27,C1292,Sowmya Iyer,sowmya.iyer41@gmail.com,9456176402,Chennai,Plastic Mat,Household,,194.11,0.15,Cash,Direct Sales,Delivered,5.0,Cash,False,False,missing_quantity
+ORD111612,2025-05-03,2025-05-09,C2037,Priya Kumar,priya.kumar38@gmail.com,9634273771,Erode,,,3.0,323.14,0.1,UPI,Direct Sales,Returned,5.0,Online,False,False,missing_product
+ORD107286,2025-09-28,2025-10-02,C3938,Revathi Raj,,9528452521,Madurai,Toothpaste,Personal Care,,102.67,0.05,Card,Online,Delivered,3.0,Online,False,False,missing_quantity
+ORD100994,,2025-03-13,C2148,Deepa Sundar,deepa.sundar25@yahoo.com,6425348349,Vellore,Shampoo,Personal Care,11.0,222.47,0.2,Card,Direct Sales,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD100732,2025-04-20,2025-04-27,C2135,Harish Sundar,harish.sundar31@gmail.com,6667095353,Erode,,,4.0,246.29,0.05,UPI,Direct Sales,Pending,4.0,Online,False,False,missing_product
+ORD109608,2024-09-25,2024-10-02,C3521,Anitha Pandian,anitha.pandian19@gmail.com,7235729166,Coimbatore,,,12.0,150.95,0.2,Cash,Online,Shipped,1.0,Cash,False,False,missing_product
+ORD100377,,2025-02-03,C3025,Karthik Krishnan,karthik.krishnan95@yahoo.com,8846458828,Vellore,Cola 2L,Beverages,9.0,96.76,0.05,UPI,Online,Delivered,3.0,Online,False,False,missing_or_invalid_order_date
+ORD100852,2025-06-05,2025-06-10,C1767,Anitha Nathan,anitha.nathan84@gmail.com,7324112479,Coimbatore,Floor Cleaner,Household,,156.28,0.1,Cash,Direct Sales,Delivered,4.0,Cash,False,False,missing_quantity
+ORD109037,2024-07-11,,C3258,Kavya Iyer,kavya.iyer70@gmail.com,9539922688,Vellore,Fruit Juice,Beverages,9999.0,100.22,0.05,Card,Direct Sales,Delivered,5.0,Online,False,False,invalid_quantity
+ORD111645,2024-09-02,2024-09-08,C2802,Gowtham Pandian,gowtham.pandian80@gmail.com,9748258411,Chennai,Cola 2L,Beverages,,84.29,0.15,Cash,Direct Sales,Pending,,Cash,False,False,missing_quantity
+ORD108757,2024-11-09,2024-11-12,C1243,Nithya Sundar,nithya.sundar95@outlook.com,9518943998,Madurai,Coffee Powder,Beverages,,366.32,0.0,Cash,Wholesaler,Delivered,,Cash,False,False,missing_quantity
+ORD104670,2024-03-17,2024-03-22,C2480,Karthik Mohan,karthik.mohan32@outlook.com,6347889309,Chennai,Carpet Roll,Furnishing,,892.23,0.1,Card,Direct Sales,Delivered,3.0,Online,False,False,missing_quantity
+ORD111251,2025-10-09,2025-10-10,C3141,Deepa Selvam,deepa.selvam71@outlook.com,9110941411,Tirunelveli,Soap Pack,Personal Care,9999.0,128.83,0.0,UPI,Wholesaler,Returned,3.0,Online,False,False,invalid_quantity
+ORD110715,,2025-03-05,C3703,Manoj Pandian,manoj.pandian2@yahoo.com,8233428408,Coimbatore,Wheat Flour,Grocery,5.0,48.4,0.05,UPI,Direct Sales,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD106176,,2025-07-14,C3431,Kavya Devi,kavya.devi65@yahoo.com,9816574508,Tirunelveli,Cola 2L,Beverages,3.0,88.91,0.0,Card,Online,Cancelled,5.0,Online,False,False,missing_or_invalid_order_date
+ORD103174,2024-04-24,2024-04-30,C3639,Lakshmi Devi,lakshmi.devi87@gmail.com,8115070642,Tirunelveli,Floor Cleaner,Household,,162.08,0.2,Net Banking,Online,Shipped,5.0,Online,False,False,missing_quantity
+ORD101122,2025-06-13,2025-06-15,C1177,Harish Sundar,harish.sundar42@gmail.com,7913406426,Chennai,Groundnut Oil,Grocery,,207.31,0.15,Card,Direct Sales,Cancelled,4.0,Online,False,False,missing_quantity
+ORD100890,2024-01-16,2024-01-22,C3255,Gowtham Nathan,gowtham.nathan54@yahoo.com,8739547297,Tiruchirappalli,Carpet Roll,Furnishing,,973.25,0.05,UPI,Wholesaler,Delivered,5.0,Online,False,False,missing_quantity
+ORD103660,2025-06-21,2025-06-22,C2154,Lakshmi Krishnan,lakshmi.krishnan6@outlook.com,6358702975,Salem,Face Wash,Personal Care,-1.0,170.13,0.0,UPI,Online,Cancelled,4.0,Online,False,False,invalid_quantity
+ORD107831,2024-02-07,2024-02-13,C3098,Nithya Devi,nithya.devi34@outlook.com,7468273768,Tirunelveli,Turmeric Powder,Grocery,0.0,77.22,0.1,UPI,Direct Sales,Delivered,,Online,False,False,invalid_quantity
+ORD108235,,2025-11-17,C1034,Deepa Nathan,deepa.nathan30@outlook.com,6685262177,Tirunelveli,Coffee Powder,Beverages,4.0,340.02,0.1,Net Banking,Direct Sales,Delivered,4.0,Online,True,False,missing_or_invalid_order_date
+ORD103389,2025-07-16,2025-07-18,C3850,Nithya Mohan,nithya.mohan59@gmail.com,7440478224,Madurai,,,6.0,85.75,0.0,UPI,Direct Sales,Delivered,5.0,Online,False,False,missing_product
+ORD100517,2024-08-12,2024-08-14,C2652,Nithya Pandian,nithya.pandian23@outlook.com,8826838187,Coimbatore,Carpet Roll,Furnishing,,978.74,0.05,Cash,Direct Sales,Returned,1.0,Cash,False,False,missing_quantity
+ORD108704,,2025-03-04,C1903,Nithya Krishnan,nithya.krishnan46@gmail.com,8357685956,Chennai,Toothpaste,Personal Care,13.0,89.29,0.0,UPI,Online,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD105122,2024-05-29,2024-05-31,C1491,Karthik Raj,karthik.raj45@outlook.com,9405195254,Erode,Soap Pack,Personal Care,,124.23,0.0,UPI,Direct Sales,Delivered,4.0,Online,False,False,missing_quantity
+ORD101545,,2024-06-23,C1234,Deepa Iyer,deepa.iyer87@outlook.com,9766008563,Tiruchirappalli,Face Wash,Personal Care,4.0,168.19,0.1,Cash,Direct Sales,Delivered,4.0,Cash,False,False,missing_or_invalid_order_date
+ORD102043,,2024-12-09,C2989,Gowtham Krishnan,gowtham.krishnan40@gmail.com,8667533978,Chennai,Cola 2L,Beverages,18.0,89.24,0.05,Cash,Direct Sales,Delivered,,Cash,False,False,missing_or_invalid_order_date
+ORD106532,,2025-10-09,C2667,Nithya Krishnan,nithya.krishnan82@outlook.com,9737782505,Erode,Cooking Oil,Grocery,6.0,156.01,0.2,Card,Direct Sales,Delivered,1.0,Online,False,False,missing_or_invalid_order_date
+ORD103253,2025-05-30,2025-06-02,C3920,Karthik Iyer,karthik.iyer92@gmail.com,9273159267,Tirunelveli,Sugar,Grocery,,50.67,0.05,UPI,Direct Sales,Delivered,3.0,Online,False,False,missing_quantity
+ORD109274,,2024-10-15,C3710,Karthik Raj,karthik.raj53@outlook.com,6419119079,Madurai,Carpet Roll,Furnishing,8.0,972.9,0.05,Card,Wholesaler,Shipped,4.0,Online,False,False,missing_or_invalid_order_date
+ORD104275,2024-02-09,2024-02-11,C2678,Suresh Krishnan,suresh.krishnan55@yahoo.com,8196941429,Erode,Fruit Juice,Beverages,,101.96,0.0,Card,Direct Sales,Delivered,4.0,Online,False,False,missing_quantity
+ORD101444,2024-10-14,2024-10-16,C2313,Revathi Pandian,revathi.pandian38@outlook.com,6724780932,Coimbatore,Rubber Mat,Household,,200.13,0.1,Cash,Wholesaler,Delivered,5.0,Cash,False,False,missing_quantity
+ORD105648,2024-12-19,2024-12-26,C3669,Suresh Sundar,suresh.sundar60@gmail.com,9914813174,Coimbatore,Floor Cleaner,Household,,145.17,0.05,Card,Online,Delivered,2.0,Online,False,False,missing_quantity
+ORD111245,2024-07-21,2024-07-27,C3411,Bala Selvam,bala.selvam77@outlook.com,8206097630,Chennai,Soap Pack,Personal Care,,115.64,0.2,UPI,Online,Delivered,5.0,Online,False,False,missing_quantity
+ORD106595,2024-06-26,2024-06-27,C1702,Suresh Kumar,suresh.kumar83@outlook.com,6593349371,Chennai,Cooking Oil,Grocery,,160.7,0.1,Net Banking,Direct Sales,Shipped,4.0,Online,True,False,missing_quantity
+ORD105174,2025-10-04,2025-10-11,C1366,Naveen Raj,naveen.raj96@yahoo.com,7769491982,Chennai,Cotton Fabric,Furnishing,9999.0,314.99,0.15,Cash,Direct Sales,Delivered,5.0,Cash,False,False,invalid_quantity
+ORD103492,,2024-12-01,C2841,Suresh Sundar,suresh.sundar26@yahoo.com,9408243462,Chennai,Sugar,Grocery,11.0,51.69,0.0,Card,Direct Sales,Delivered,3.0,Online,False,False,missing_or_invalid_order_date
+ORD105845,2025-02-23,2025-02-26,C3128,Suresh Krishnan,suresh.krishnan87@outlook.com,7153727754,Vellore,Silk Fabric,Furnishing,,637.72,0.2,UPI,Online,Cancelled,1.0,Online,False,False,missing_quantity
+ORD103502,2025-12-20,2025-12-24,C2053,Deepa Pandian,deepa.pandian4@gmail.com,9513555592,Salem,Turmeric Powder,Grocery,,87.23,0.1,UPI,Online,Delivered,3.0,Online,False,False,missing_quantity
+ORD100539,2025-05-11,2025-05-15,C2836,Harish Devi,harish.devi26@gmail.com,7692795912,Chennai,Plastic Mat,Household,,188.74,0.05,Card,Direct Sales,Delivered,5.0,Online,False,False,missing_quantity
+ORD111773,2025-03-22,2025-03-23,C3213,Gowtham Raj,gowtham.raj91@outlook.com,9401735825,Tirunelveli,Groundnut Oil,Grocery,9999.0,179.7,0.15,UPI,Online,Pending,4.0,Online,False,False,invalid_quantity
+ORD111892,2024-06-05,2024-06-07,C3529,Anitha Sundar,anitha.sundar66@gmail.com,7076590556,Salem,Silk Fabric,Furnishing,-5.0,699.27,0.05,Net Banking,Direct Sales,Delivered,5.0,Online,False,False,invalid_quantity
+ORD102930,,2025-06-23,C3453,Lakshmi Selvam,lakshmi.selvam17@gmail.com,8590750578,Tiruchirappalli,Silk Fabric,Furnishing,9.0,654.15,0.0,Card,Online,Returned,5.0,Online,False,False,missing_or_invalid_order_date
+ORD104772,2024-07-02,2024-07-09,C2217,Lakshmi Devi,lakshmi.devi83@yahoo.com,9121124687,Tiruchirappalli,Silk Fabric,Furnishing,,630.12,0.1,UPI,Online,Delivered,5.0,Online,False,False,missing_quantity
+ORD100042,,2025-03-18,C2980,Meena Krishnan,meena.krishnan62@yahoo.com,6272463554,Coimbatore,Cola 2L,Beverages,18.0,95.03,0.2,UPI,Direct Sales,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD110896,,2025-07-29,C1973,Arun Selvam,arun.selvam31@outlook.com,6375604512,Chennai,Cola 2L,Beverages,11.0,95.29,0.0,UPI,Online,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD104849,2025-08-16,2025-08-20,C1034,Deepa Nathan,deepa.nathan59@outlook.com,7700251964,Coimbatore,Detergent,Household,,230.3,0.0,Cash,Online,Delivered,3.0,Cash,False,False,missing_quantity
+ORD107445,2024-07-26,2024-07-27,C3766,Bala Selvam,bala.selvam93@yahoo.com,8012383625,Salem,Coffee Powder,Beverages,9999.0,326.04,0.0,UPI,Direct Sales,Delivered,3.0,Online,False,False,invalid_quantity
+ORD102168,2031-05-14,,C1690,Harish Sundar,harish.sundar11@yahoo.com,8758717365,Erode,Detergent,Household,8.0,216.31,0.1,Card,Direct Sales,Delivered,5.0,Online,False,False,order_date_out_of_range
+ORD110084,2025-06-03,2025-06-08,C3487,Anitha Mohan,anitha.mohan81@yahoo.com,9650090154,Coimbatore,Silk Fabric,Furnishing,,672.82,0.0,Cash,Wholesaler,Returned,3.0,Cash,False,False,missing_quantity
+ORD108859,2025-09-03,2025-09-05,C1621,Lakshmi Devi,lakshmi.devi18@gmail.com,6245113555,Madurai,Plastic Mat,Household,,179.09,0.05,Cash,Online,Delivered,,Cash,False,False,missing_quantity
+ORD105971,2031-05-14,,C2052,Gowtham Krishnan,gowtham.krishnan51@gmail.com,9516545953,Chennai,Cotton Fabric,Furnishing,20.0,293.04,0.05,Cash,Direct Sales,Cancelled,5.0,Cash,False,False,order_date_out_of_range
+ORD102362,,2025-08-18,C3455,Gowtham Nathan,gowtham.nathan21@gmail.com,7744727300,Chennai,Floor Cleaner,Household,1.0,149.54,0.05,Net Banking,Direct Sales,Delivered,3.0,Online,False,False,missing_or_invalid_order_date
+ORD107112,2024-07-11,2024-07-14,C3482,Naveen Devi,naveen.devi25@yahoo.com,6913650829,Chennai,Detergent,Household,0.0,209.42,0.0,Cash,Online,Delivered,3.0,Cash,False,False,invalid_quantity
+ORD103346,2025-12-24,2025-12-28,C2152,Nithya Pandian,nithya.pandian7@outlook.com,7163304208,Salem,Soap Pack,Personal Care,,117.59,0.1,Cash,Wholesaler,Pending,4.0,Cash,False,False,missing_quantity
+ORD108380,2024-10-06,2024-10-12,C1953,Ravi Mohan,ravi.mohan45@outlook.com,7566669817,Erode,,,16.0,313.34,0.05,Cash,Direct Sales,Delivered,3.0,Cash,False,False,missing_product
+ORD107943,2024-04-09,2024-04-14,C2196,Bala Mohan,bala.mohan80@outlook.com,7336143238,Tirunelveli,Rubber Mat,Household,,207.11,0.0,Net Banking,Wholesaler,Returned,5.0,Online,False,False,missing_quantity
+ORD104001,,2025-06-26,C1452,Ravi Raj,ravi.raj33@outlook.com,7073106108,Salem,Green Tea,Beverages,8.0,270.98,0.2,Card,Online,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD110722,,2025-09-08,C1225,Lakshmi Raj,lakshmi.raj84@gmail.com,6508721772,Madurai,Plastic Mat,Household,1.0,176.18,0.05,Card,Wholesaler,Delivered,2.0,Online,False,False,missing_or_invalid_order_date
+ORD104245,2025-12-02,2025-12-09,C3460,Meena Nathan,meena.nathan78@yahoo.com,8800658358,Vellore,Groundnut Oil,Grocery,-1.0,200.85,0.0,Cash,Online,Delivered,4.0,Cash,False,False,invalid_quantity
+ORD105475,2024-11-19,2024-11-25,C2067,Lakshmi Mohan,lakshmi.mohan1@gmail.com,8920678522,Coimbatore,Shampoo,Personal Care,0.0,190.03,0.0,UPI,Online,Returned,5.0,Online,False,False,invalid_quantity
+ORD106463,2024-06-11,,C3754,Suresh Iyer,suresh.iyer52@outlook.com,7615258953,Chennai,Rubber Mat,Household,,201.48,0.0,Cash,Online,Delivered,4.0,Cash,False,False,missing_quantity
+ORD111573,2025-01-11,2025-01-17,C3212,Divya Mohan,divya.mohan63@gmail.com,9470798081,Tirunelveli,Coffee Powder,Beverages,,360.08,0.05,Cash,Direct Sales,Delivered,5.0,Cash,False,False,missing_quantity
+ORD109955,,2024-10-15,C1367,Anitha Krishnan,anitha.krishnan71@gmail.com,7724707506,Salem,Cotton Fabric,Furnishing,2.0,334.07,0.05,Net Banking,Direct Sales,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD108327,2025-05-29,2025-06-05,C2460,Anitha Krishnan,anitha.krishnan12@yahoo.com,8924499471,Chennai,Sugar,Grocery,,44.92,0.0,Cash,Direct Sales,Delivered,3.0,Cash,False,False,missing_quantity
+ORD108043,2031-05-14,,C3562,Deepa Sundar,deepa.sundar86@gmail.com,9963608232,Salem,Silk Fabric,Furnishing,18.0,686.45,0.1,UPI,Direct Sales,Delivered,2.0,Online,False,False,order_date_out_of_range
+ORD101041,,2024-10-18,C1455,Sowmya Sundar,sowmya.sundar52@outlook.com,8804555649,Erode,Coffee Powder,Beverages,8.0,319.42,0.0,UPI,Direct Sales,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD110393,2024-08-15,2024-08-19,C1378,Ravi Devi,ravi.devi87@yahoo.com,9112994030,Salem,Wheat Flour,Grocery,9999.0,57.01,0.0,UPI,Online,Delivered,5.0,Online,False,False,invalid_quantity
+ORD107032,,2025-12-22,C1526,Nithya Krishnan,nithya.krishnan92@yahoo.com,6319353525,Tirunelveli,Detergent,Household,16.0,212.48,0.05,Net Banking,Online,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD107717,2024-10-31,2024-11-01,C1683,Meena Selvam,meena.selvam67@yahoo.com,,Coimbatore,Cola 2L,Beverages,9999.0,85.55,0.1,UPI,Direct Sales,Delivered,1.0,Online,False,False,invalid_quantity
+ORD105518,2024-10-22,2024-10-27,C3266,Kavya Kumar,kavya.kumar48@yahoo.com,9775172357,Madurai,Face Wash,Personal Care,,165.55,0.1,UPI,Online,Delivered,3.0,Online,False,False,missing_quantity
+ORD104397,2025-01-27,2025-02-02,C2279,Deepa Selvam,deepa.selvam89@outlook.com,8878095953,Tiruchirappalli,Groundnut Oil,Grocery,,186.07,0.15,Card,Direct Sales,Delivered,3.0,Online,False,False,missing_quantity
+ORD101450,2024-08-12,2024-08-19,C2208,Sowmya Devi,sowmya.devi39@yahoo.com,6851099785,Madurai,,,9.0,180.12,0.0,Card,Online,Returned,4.0,Online,False,True,missing_product
+ORD108534,2024-05-07,2024-05-14,C2099,Gowtham Nathan,gowtham.nathan59@outlook.com,8808321889,Madurai,Cooking Oil,Grocery,-5.0,173.0,0.1,UPI,Online,Delivered,4.0,Online,False,False,invalid_quantity
+ORD111756,2025-06-28,2025-06-29,C1252,Nithya Iyer,nithya.iyer58@gmail.com,6235864209,Madurai,Plastic Mat,Household,-1.0,175.12,0.1,UPI,Online,Delivered,4.0,Online,False,False,invalid_quantity
+ORD106795,2024-08-16,2024-08-20,C3549,Vijay Nathan,vijay.nathan19@yahoo.com,7720157144,Chennai,Rubber Mat,Household,,225.8,0.1,Card,Online,Pending,4.0,Online,False,False,missing_quantity
+ORD107841,,2024-07-07,C1183,Ravi Mohan,ravi.mohan39@yahoo.com,,Chennai,Cotton Fabric,Furnishing,2.0,316.08,0.1,Cash,Online,Delivered,3.0,Cash,False,False,missing_or_invalid_order_date
+ORD101521,,2025-01-19,C1670,Divya Nathan,divya.nathan40@yahoo.com,9462358357,Chennai,Cola 2L,Beverages,2.0,87.33,0.0,Cash,Online,Delivered,5.0,Cash,False,False,missing_or_invalid_order_date
+ORD106930,2024-04-05,2024-04-06,C3788,Gowtham Devi,gowtham.devi49@yahoo.com,6447584906,Chennai,Carpet Roll,Furnishing,,959.76,0.05,UPI,Wholesaler,Shipped,3.0,Online,False,False,missing_quantity
+ORD106818,2025-11-13,2025-11-16,C3149,Arun Nathan,arun.nathan97@yahoo.com,6804155925,Coimbatore,,,12.0,86.28,0.05,Cash,Direct Sales,Delivered,5.0,Cash,False,False,missing_product
+ORD103257,2024-08-29,2024-08-30,C1178,Harish Krishnan,harish.krishnan65@outlook.com,9816551108,Chennai,Silk Fabric,Furnishing,9999.0,691.2,0.1,Card,Direct Sales,Delivered,3.0,Online,False,False,invalid_quantity
+ORD105547,2025-10-24,2025-10-26,C2446,Naveen Pandian,naveen.pandian83@gmail.com,9792447048,Madurai,Plastic Mat,Household,,174.5,0.1,UPI,Direct Sales,Delivered,3.0,Online,False,False,missing_quantity
+ORD103293,2025-09-30,2025-10-05,C2435,Anitha Sundar,anitha.sundar94@yahoo.com,9777621994,Chennai,Groundnut Oil,Grocery,9999.0,174.13,0.15,Cash,Wholesaler,Delivered,3.0,Cash,False,False,invalid_quantity
+ORD109500,2024-12-10,2024-12-14,C2850,Priya Selvam,priya.selvam66@outlook.com,7815828076,Chennai,Detergent,Household,,229.26,0.0,Cash,Direct Sales,Delivered,3.0,Cash,True,False,missing_quantity
+ORD109948,2024-07-19,2024-07-24,C2450,Karthik Devi,karthik.devi59@gmail.com,9984018734,Chennai,Detergent,Household,9999.0,218.35,0.2,Cash,Online,Delivered,2.0,Cash,False,False,invalid_quantity
+ORD103432,2025-04-20,2025-04-22,C2254,Sowmya Kumar,sowmya.kumar54@gmail.com,8170537168,Madurai,Cotton Fabric,Furnishing,,310.38,0.05,UPI,Direct Sales,Delivered,5.0,Online,True,False,missing_quantity
+ORD101909,,2025-05-12,C1676,Karthik Kumar,karthik.kumar54@yahoo.com,7458908115,Vellore,Detergent,Household,16.0,223.66,0.0,Card,Wholesaler,Pending,4.0,Online,False,False,missing_or_invalid_order_date
+ORD102371,2025-05-11,2025-05-17,C3069,Ravi Nathan,ravi.nathan45@gmail.com,6762909710,Vellore,Green Tea,Beverages,,262.54,0.05,UPI,Online,Delivered,3.0,Online,False,False,missing_quantity
+ORD104724,2025-02-11,2025-02-16,C1879,Lakshmi Selvam,lakshmi.selvam68@gmail.com,8693689656,Coimbatore,Groundnut Oil,Grocery,,208.49,0.05,UPI,Online,Delivered,5.0,Online,False,False,missing_quantity
+ORD111054,2024-08-12,2024-08-18,C1799,Ravi Sundar,ravi.sundar13@outlook.com,9813775196,Tirunelveli,Rubber Mat,Household,-5.0,219.19,0.1,UPI,Direct Sales,Delivered,4.0,Online,False,False,invalid_quantity
+ORD109142,2025-11-05,2025-11-08,C3594,Naveen Iyer,naveen.iyer11@yahoo.com,6967531764,Salem,Carpet Roll,Furnishing,0.0,863.79,0.0,Cash,Direct Sales,Delivered,2.0,Cash,False,True,invalid_quantity
+ORD100343,,2025-07-05,C3703,Vijay Selvam,vijay.selvam47@outlook.com,9888964492,Chennai,Shampoo,Personal Care,5.0,207.97,0.05,Net Banking,Direct Sales,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD107326,,2025-10-09,C2037,Naveen Iyer,naveen.iyer29@yahoo.com,9189722105,Tiruchirappalli,Cotton Fabric,Furnishing,12.0,335.3,0.05,UPI,Online,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD110198,2025-11-22,2025-11-26,C1717,Karthik Iyer,karthik.iyer81@yahoo.com,9833835397,Chennai,Floor Cleaner,Household,,140.56,0.15,UPI,Direct Sales,Returned,4.0,Online,False,False,missing_quantity
+ORD111067,2025-07-06,2025-07-08,C2621,Anitha Selvam,anitha.selvam48@gmail.com,6680841204,Madurai,Turmeric Powder,Grocery,,82.04,0.0,Cash,Online,Delivered,5.0,Cash,False,False,missing_quantity
+ORD100000,2025-01-04,2025-01-06,C1266,Bala Iyer,bala.iyer60@outlook.com,9314405867,Chennai,Carpet Roll,Furnishing,9999.0,942.0,0.0,Cash,Online,Delivered,5.0,Cash,False,False,invalid_quantity
+ORD103648,2025-12-10,2025-12-13,C3325,Naveen Nathan,naveen.nathan27@yahoo.com,8035957573,Chennai,,,13.0,141.01,0.2,UPI,Wholesaler,Delivered,4.0,Online,False,False,missing_product
+ORD110089,2025-06-10,2025-06-13,C2453,Ravi Krishnan,ravi.krishnan56@outlook.com,7770786341,Madurai,Cotton Fabric,Furnishing,-1.0,296.96,0.0,UPI,Direct Sales,Delivered,5.0,Online,False,False,invalid_quantity
+ORD100778,,2025-01-25,C3852,Arun Nathan,arun.nathan37@yahoo.com,7915053967,Madurai,Groundnut Oil,Grocery,12.0,184.49,0.05,Cash,Direct Sales,Pending,4.0,Cash,False,False,missing_or_invalid_order_date
+ORD107388,2024-07-18,2024-07-25,C1384,Ravi Selvam,ravi.selvam22@gmail.com,,Tirunelveli,Cotton Fabric,Furnishing,-5.0,309.73,0.0,Card,Direct Sales,Pending,,Online,False,True,invalid_quantity
+ORD110667,2025-01-20,2025-01-26,C3962,Lakshmi Iyer,lakshmi.iyer23@outlook.com,8486961737,Tiruchirappalli,Silk Fabric,Furnishing,9999.0,658.98,0.05,Cash,Direct Sales,Delivered,4.0,Cash,False,False,invalid_quantity
+ORD106575,2025-01-31,2025-02-04,C3337,Arun Nathan,arun.nathan59@yahoo.com,8704013159,Tiruchirappalli,,,,50.98,0.05,UPI,Online,Delivered,5.0,Online,False,False,missing_quantity
+ORD103448,,2024-11-04,C3249,Lakshmi Pandian,lakshmi.pandian21@yahoo.com,7081609723,Tiruchirappalli,Soap Pack,Personal Care,5.0,113.94,0.0,Cash,Online,Delivered,5.0,Cash,False,False,missing_or_invalid_order_date
+ORD101642,2024-09-03,2024-09-08,C1084,Kavya Pandian,kavya.pandian77@gmail.com,9660180406,Madurai,Wheat Flour,Grocery,,50.2,0.1,UPI,Direct Sales,Delivered,4.0,Online,False,False,missing_quantity
+ORD103338,,2025-03-21,C2138,Manoj Sundar,manoj.sundar31@gmail.com,8825263463,Madurai,Coffee Powder,Beverages,6.0,345.34,0.0,Net Banking,Online,Delivered,1.0,Online,False,False,missing_or_invalid_order_date
+ORD109359,,2025-05-16,C2810,Lakshmi Mohan,lakshmi.mohan53@gmail.com,7569467738,Salem,Coffee Powder,Beverages,10.0,325.74,0.05,Cash,Online,Returned,,Cash,False,False,missing_or_invalid_order_date
+ORD104143,2025-12-25,2025-12-30,C3478,Vijay Mohan,vijay.mohan23@yahoo.com,8902141565,Salem,Wheat Flour,Grocery,-1.0,48.23,0.0,Card,Wholesaler,Pending,5.0,Online,False,False,invalid_quantity
+ORD103221,2024-04-21,2024-04-27,C2672,Suresh Krishnan,suresh.krishnan68@outlook.com,6884667310,Chennai,Groundnut Oil,Grocery,9999.0,183.46,0.0,UPI,Direct Sales,Pending,3.0,Online,False,False,invalid_quantity
+ORD106095,2025-01-28,2025-02-02,C3361,Bala Sundar,,9522151680,Erode,Soap Pack,Personal Care,9999.0,117.37,0.2,Card,Direct Sales,Delivered,1.0,Online,False,False,invalid_quantity
+ORD108340,2024-08-08,2024-08-12,C1767,Arun Pandian,arun.pandian45@gmail.com,6577219377,Madurai,Coffee Powder,Beverages,0.0,346.82,0.0,UPI,Direct Sales,Cancelled,4.0,Online,False,False,invalid_quantity
+ORD103111,,2024-06-23,C3580,Arun Iyer,arun.iyer60@gmail.com,8716189890,Chennai,Fruit Juice,Beverages,14.0,107.03,0.05,Card,Direct Sales,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD102613,2024-06-02,2024-06-08,C3079,Divya Devi,divya.devi46@gmail.com,8318424891,Coimbatore,Face Wash,Personal Care,,159.94,0.0,Card,Online,Delivered,5.0,Online,False,False,missing_quantity
+ORD104507,2024-05-03,2024-05-07,C2898,Gowtham Sundar,gowtham.sundar68@outlook.com,9350600271,Tiruchirappalli,Face Wash,Personal Care,9999.0,160.47,0.05,Card,Wholesaler,Delivered,2.0,Online,False,False,invalid_quantity
+ORD110656,,2024-06-08,C3136,Meena Devi,meena.devi83@outlook.com,9063157747,Tirunelveli,Fruit Juice,Beverages,10.0,107.96,0.0,UPI,Direct Sales,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD104499,2024-11-05,2024-11-06,C3310,Lakshmi Pandian,lakshmi.pandian75@gmail.com,9030407203,Salem,Turmeric Powder,Grocery,,89.61,0.05,UPI,Wholesaler,Delivered,1.0,Online,False,False,missing_quantity
+ORD110394,2024-03-07,2024-03-14,C3446,Revathi Nathan,revathi.nathan41@gmail.com,8459176848,Chennai,Groundnut Oil,Grocery,,173.74,0.2,UPI,Direct Sales,Delivered,,Online,False,False,missing_quantity
+ORD106606,2025-03-28,2025-03-30,C1893,Gowtham Iyer,gowtham.iyer28@gmail.com,9805286643,Salem,Coffee Powder,Beverages,0.0,348.91,0.0,UPI,Direct Sales,Cancelled,4.0,Online,False,False,invalid_quantity
+ORD111765,,2024-04-08,C2006,Lakshmi Selvam,lakshmi.selvam20@yahoo.com,6947243230,Madurai,Fruit Juice,Beverages,3.0,106.25,0.1,Net Banking,Online,Cancelled,4.0,Online,False,False,missing_or_invalid_order_date
+ORD101863,2025-02-28,2025-03-04,C2288,Suresh Raj,suresh.raj52@gmail.com,8759104693,Vellore,Sugar,Grocery,,48.0,0.0,UPI,Wholesaler,Delivered,4.0,Online,False,False,missing_quantity
+ORD110746,2024-11-22,2024-11-27,C3349,Divya Raj,divya.raj23@outlook.com,7781735097,Chennai,Face Wash,Personal Care,,161.1,0.05,Card,Direct Sales,Delivered,5.0,Online,False,False,missing_quantity
+ORD107185,2024-01-21,2024-01-23,C1143,Karthik Pandian,karthik.pandian83@outlook.com,7995492870,Madurai,Green Tea,Beverages,,248.03,0.0,UPI,Direct Sales,Delivered,4.0,Online,False,False,missing_quantity
+ORD108561,2025-07-12,2025-07-16,C3728,Suresh Raj,suresh.raj11@outlook.com,8773099008,Erode,Plastic Mat,Household,9999.0,195.48,0.05,UPI,Direct Sales,Delivered,5.0,Online,False,False,invalid_quantity
+ORD102510,,2025-09-14,C1063,Manoj Krishnan,manoj.krishnan86@yahoo.com,9909387639,Coimbatore,Silk Fabric,Furnishing,8.0,612.87,0.1,UPI,Direct Sales,Cancelled,5.0,Online,False,False,missing_or_invalid_order_date
+ORD108845,2024-05-22,2024-05-24,C2445,Priya Krishnan,priya.krishnan55@yahoo.com,6051692304,Erode,Soap Pack,Personal Care,9999.0,112.02,0.1,Cash,Online,Returned,2.0,Cash,False,False,invalid_quantity
+ORD100212,2024-08-15,2024-08-17,C1523,Nithya Sundar,nithya.sundar88@yahoo.com,8907932743,Chennai,Fruit Juice,Beverages,,107.4,0.1,Cash,Online,Delivered,3.0,Cash,False,False,missing_quantity
+ORD100485,2024-12-08,2024-12-10,C2164,Manoj Krishnan,manoj.krishnan37@yahoo.com,9255921415,Tiruchirappalli,Cotton Fabric,Furnishing,,334.09,0.0,UPI,Online,Delivered,4.0,Online,False,False,missing_quantity
+ORD108259,,2025-08-07,C2879,Meena Raj,meena.raj11@gmail.com,7802614295,Tirunelveli,Detergent,Household,9999.0,245.73,0.0,UPI,Online,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD100386,,2024-03-13,C2139,Kavya Mohan,kavya.mohan79@yahoo.com,9713273610,Salem,Carpet Roll,Furnishing,17.0,907.39,0.0,Card,Direct Sales,Delivered,,Online,False,False,missing_or_invalid_order_date
+ORD102403,2025-01-22,2025-01-28,C1366,Naveen Devi,naveen.devi6@outlook.com,8359128612,Tiruchirappalli,Face Wash,Personal Care,,186.7,0.05,Card,Online,Delivered,5.0,Online,False,False,missing_quantity
+ORD100422,2025-02-15,2025-02-17,C1756,Anitha Raj,anitha.raj94@outlook.com,9441275576,Vellore,Fruit Juice,Beverages,-1.0,113.73,0.0,Net Banking,Direct Sales,Delivered,5.0,Online,False,False,invalid_quantity
+ORD107469,2031-05-14,,C1823,Naveen Nathan,naveen.nathan35@gmail.com,6194280786,Vellore,Silk Fabric,Furnishing,20.0,607.43,0.0,Cash,Direct Sales,Delivered,5.0,Cash,False,False,order_date_out_of_range
+ORD109385,,2025-04-29,C1834,Divya Selvam,divya.selvam7@gmail.com,7274744999,Chennai,Cola 2L,Beverages,20.0,91.44,0.1,Net Banking,Wholesaler,Delivered,,Online,False,False,missing_or_invalid_order_date
+ORD110303,2025-11-21,2025-11-27,C1060,Gowtham Selvam,gowtham.selvam35@outlook.com,9556117610,Chennai,,,10.0,250000.0,0.05,Card,Online,Delivered,4.0,Online,False,False,missing_product
+ORD108470,,2025-08-28,C3587,Arun Raj,arun.raj77@yahoo.com,9171486692,Tirunelveli,Face Wash,Personal Care,19.0,168.92,0.05,Cash,Direct Sales,Pending,5.0,Cash,False,False,missing_or_invalid_order_date
+ORD103286,2024-04-22,2024-04-23,C1096,Sowmya Kumar,,,Madurai,Rubber Mat,Household,,236.39,0.2,Card,Online,Returned,5.0,Online,False,False,missing_quantity
+ORD100718,2024-07-19,2024-07-24,C3267,Revathi Sundar,revathi.sundar83@gmail.com,7746325305,Madurai,Cotton Fabric,Furnishing,,317.76,0.15,UPI,Wholesaler,Cancelled,4.0,Online,False,False,missing_quantity
+ORD111752,2024-07-27,2024-07-30,C2008,Vijay Kumar,vijay.kumar70@outlook.com,8261670945,Vellore,Shampoo,Personal Care,0.0,228.74,0.05,UPI,Online,Delivered,5.0,Online,False,False,invalid_quantity
+ORD111425,2031-05-14,,C1788,Unknown,naveen.pandian26@outlook.com,9353945551,Tiruchirappalli,Floor Cleaner,Household,8.0,162.88,0.05,Cash,Wholesaler,Delivered,5.0,Cash,False,False,order_date_out_of_range
+ORD105779,,2025-05-12,C3983,Karthik Devi,karthik.devi31@yahoo.com,6654123514,Salem,Rubber Mat,Household,,239.74,0.2,UPI,Online,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD108570,2025-11-12,2025-11-18,C1848,Priya Pandian,priya.pandian28@yahoo.com,9682651431,Erode,Detergent,Household,,252.06,0.0,UPI,Online,Delivered,3.0,Online,False,False,missing_quantity
+ORD104764,2025-09-19,2025-09-24,C1966,Priya Pandian,priya.pandian52@yahoo.com,8628592556,Madurai,Wheat Flour,Grocery,,53.41,0.0,Card,Direct Sales,Delivered,3.0,Online,False,False,missing_quantity
+ORD101003,,2025-08-06,C1617,Suresh Raj,suresh.raj56@outlook.com,7333923247,Tiruchirappalli,Coffee Powder,Beverages,9.0,341.94,0.15,Cash,Online,Delivered,5.0,Cash,False,False,missing_or_invalid_order_date
+ORD101978,,2025-10-05,C3046,Karthik Devi,karthik.devi65@gmail.com,8697861803,Madurai,Carpet Roll,Furnishing,9.0,1026.59,0.15,UPI,Direct Sales,Cancelled,1.0,Online,False,False,missing_or_invalid_order_date
+ORD109159,2025-08-26,2025-08-30,C2869,Deepa Sundar,deepa.sundar23@yahoo.com,9493475277,Tiruchirappalli,Carpet Roll,Furnishing,,882.95,0.2,UPI,Online,Returned,,Online,False,False,missing_quantity
+ORD104863,,2025-10-09,C1164,Lakshmi Devi,lakshmi.devi61@yahoo.com,7628829375,Vellore,Cola 2L,Beverages,7.0,84.74,0.05,Net Banking,Online,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD100149,2031-05-14,,C2469,Sowmya Sundar,sowmya.sundar17@gmail.com,6646766359,Madurai,Carpet Roll,Furnishing,17.0,994.31,0.15,Cash,Direct Sales,Delivered,3.0,Cash,False,False,order_date_out_of_range
+ORD102273,2031-05-14,,C1050,Lakshmi Iyer,lakshmi.iyer82@outlook.com,7981144821,Coimbatore,Cooking Oil,Grocery,14.0,167.24,0.05,UPI,Direct Sales,Delivered,5.0,Online,False,False,order_date_out_of_range
+ORD108082,,2024-06-24,C1345,Arun Devi,arun.devi89@yahoo.com,6810408951,Erode,Shampoo,Personal Care,14.0,203.28,0.05,Card,Direct Sales,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD110611,2025-07-18,2025-07-25,C3128,Divya Iyer,divya.iyer80@outlook.com,9307063887,Chennai,Soap Pack,Personal Care,,116.23,0.2,Cash,Online,Delivered,5.0,Cash,False,False,missing_quantity
+ORD104762,2025-02-25,2025-03-01,C2986,Lakshmi Sundar,lakshmi.sundar57@yahoo.com,6359717465,Coimbatore,Carpet Roll,Furnishing,,895.78,0.1,Cash,Online,Delivered,5.0,Cash,False,False,missing_quantity
+ORD104626,2025-02-19,,C2546,Ravi Pandian,ravi.pandian73@gmail.com,8867154611,Salem,Plastic Mat,Household,,170.54,0.0,UPI,Online,Delivered,4.0,Online,False,True,missing_quantity
+ORD105639,,2025-10-06,C1736,Suresh Iyer,suresh.iyer13@gmail.com,6130423841,Tiruchirappalli,Detergent,Household,8.0,251.66,0.05,Cash,Online,Delivered,1.0,Cash,False,False,missing_or_invalid_order_date
+ORD106917,2025-05-22,2025-05-27,C1077,Priya Sundar,priya.sundar43@gmail.com,8517629110,Madurai,,,19.0,192.18,0.1,UPI,Online,Delivered,5.0,Online,False,False,missing_product
+ORD109741,2025-11-23,2025-11-29,C3677,Suresh Krishnan,suresh.krishnan42@outlook.com,7677989354,Salem,Wheat Flour,Grocery,-1.0,52.0,0.1,UPI,Direct Sales,Delivered,5.0,Online,False,False,invalid_quantity
+ORD111566,2024-10-24,2024-10-30,C3914,Gowtham Devi,gowtham.devi15@gmail.com,7627771089,Madurai,Rubber Mat,Household,9999.0,208.98,0.0,Cash,Direct Sales,Delivered,5.0,Cash,False,False,invalid_quantity
+ORD109402,2024-03-02,2024-03-03,C1294,Revathi Mohan,revathi.mohan46@yahoo.com,6883145683,Madurai,Floor Cleaner,Household,,139.94,0.05,Net Banking,Online,Pending,2.0,Online,False,False,missing_quantity
+ORD103826,2024-08-24,2024-08-31,C2343,Meena Nathan,meena.nathan59@gmail.com,6267679182,Tiruchirappalli,Turmeric Powder,Grocery,,91.96,0.05,Net Banking,Online,Delivered,5.0,Online,False,False,missing_quantity
+ORD105419,,2025-05-03,C1650,Revathi Sundar,revathi.sundar98@outlook.com,8117163326,Salem,Soap Pack,Personal Care,5.0,130.61,0.05,UPI,Wholesaler,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD108588,,2024-07-01,C1523,Bala Krishnan,bala.krishnan18@yahoo.com,8598219756,Vellore,Shampoo,Personal Care,20.0,216.07,0.1,Net Banking,Direct Sales,Cancelled,4.0,Online,False,False,missing_or_invalid_order_date
+ORD103244,,2025-04-24,C1992,Nithya Pandian,nithya.pandian82@gmail.com,6440173023,Salem,Cola 2L,Beverages,2.0,87.73,0.1,Card,Direct Sales,Delivered,,Online,False,False,missing_or_invalid_order_date
+ORD105548,2025-11-08,2025-11-09,C2490,Suresh Kumar,suresh.kumar5@gmail.com,8101713723,Vellore,Cotton Fabric,Furnishing,,296.0,0.05,Online (unspecified),Wholesaler,Delivered,5.0,Online,False,False,missing_quantity
+ORD103027,2025-09-14,2025-09-17,C1873,Revathi Kumar,revathi.kumar48@outlook.com,8996374405,Madurai,,,15.0,95.89,0.05,Cash,Online,Delivered,,Cash,False,False,missing_product
+ORD102746,,2024-05-08,C2524,Lakshmi Devi,lakshmi.devi11@yahoo.com,9833106861,Salem,Cotton Fabric,Furnishing,6.0,322.03,0.1,Cash,Online,Delivered,2.0,Cash,False,False,missing_or_invalid_order_date
+ORD111918,2025-08-30,2025-09-02,C2286,Karthik Devi,karthik.devi61@gmail.com,8522120158,Chennai,Turmeric Powder,Grocery,9999.0,86.59,0.1,UPI,Direct Sales,Delivered,4.0,Online,False,False,invalid_quantity
+ORD105353,,2025-10-30,C2505,Karthik Nathan,karthik.nathan81@yahoo.com,9968344077,Vellore,Cooking Oil,Grocery,13.0,148.69,0.0,Cash,Direct Sales,Delivered,2.0,Cash,False,False,missing_or_invalid_order_date
+ORD100899,,2024-09-15,C2857,Deepa Krishnan,deepa.krishnan97@outlook.com,,Tirunelveli,Soap Pack,Personal Care,10.0,130.74,0.1,Cash,Wholesaler,Delivered,4.0,Cash,False,False,missing_or_invalid_order_date
+ORD100646,2025-03-19,2025-03-22,C2239,Manoj Kumar,manoj.kumar13@yahoo.com,7317823140,Chennai,Cooking Oil,Grocery,,146.3,0.2,Net Banking,Online,Delivered,,Online,False,False,missing_quantity
+ORD108033,2024-02-20,2024-02-25,C3916,Priya Mohan,priya.mohan7@outlook.com,9939838829,Salem,Groundnut Oil,Grocery,,189.14,0.05,Card,Online,Delivered,4.0,Online,False,False,missing_quantity
+ORD110837,2024-06-06,2024-06-08,C3959,Priya Kumar,priya.kumar40@outlook.com,8750771210,Coimbatore,Rubber Mat,Household,,215.69,0.2,Card,Direct Sales,Delivered,5.0,Online,False,False,missing_quantity
+ORD111290,,2025-03-20,C2298,Kavya Krishnan,kavya.krishnan75@yahoo.com,9219464612,Chennai,Green Tea,Beverages,8.0,266.63,0.15,Cash,Online,Delivered,2.0,Cash,False,False,missing_or_invalid_order_date
+ORD105830,2024-03-29,2024-04-03,C2501,Naveen Raj,naveen.raj7@outlook.com,8864067867,Tirunelveli,Turmeric Powder,Grocery,9999.0,79.0,0.1,UPI,Direct Sales,Cancelled,5.0,Online,False,False,invalid_quantity
+ORD102675,2025-11-16,2025-11-23,C1149,Sowmya Devi,sowmya.devi60@yahoo.com,6324799956,Tiruchirappalli,Face Wash,Personal Care,,183.01,0.1,UPI,Online,Delivered,,Online,False,False,missing_quantity
+ORD101387,2024-12-10,2024-12-11,C1452,Karthik Mohan,karthik.mohan97@yahoo.com,,Tirunelveli,Turmeric Powder,Grocery,0.0,78.69,0.0,Card,Wholesaler,Shipped,5.0,Online,False,False,invalid_quantity
+ORD103529,2024-11-06,2024-11-12,C3723,Meena Raj,meena.raj66@outlook.com,6137898308,Erode,Rubber Mat,Household,,209.54,0.05,Cash,Online,Delivered,4.0,Cash,False,False,missing_quantity
+ORD102365,2024-05-28,2024-05-29,C3346,Arun Pandian,arun.pandian47@yahoo.com,7452601289,Coimbatore,Carpet Roll,Furnishing,,1041.47,0.0,Cash,Direct Sales,Delivered,5.0,Cash,False,False,missing_quantity
+ORD100924,2031-05-14,,C3118,Vijay Selvam,vijay.selvam46@outlook.com,6845354838,Madurai,Cotton Fabric,Furnishing,-1.0,299.7,0.0,Cash,Direct Sales,Delivered,3.0,Cash,False,False,order_date_out_of_range
+ORD102296,2025-12-10,2025-12-12,C3249,Vijay Pandian,vijay.pandian3@yahoo.com,9020412227,Chennai,Silk Fabric,Furnishing,8.0,662.23,1.5,UPI,Wholesaler,Delivered,4.0,Online,False,False,invalid_discount
+ORD107697,,2024-06-22,C1427,Gowtham Iyer,gowtham.iyer65@yahoo.com,,Madurai,Cotton Fabric,Furnishing,4.0,300.51,0.2,UPI,Direct Sales,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD100622,2024-05-12,2024-05-19,C3683,Kavya Raj,kavya.raj71@outlook.com,9501313261,Tiruchirappalli,Silk Fabric,Furnishing,,576.37,0.05,UPI,Direct Sales,Delivered,4.0,Online,False,False,missing_quantity
+ORD101482,2025-02-11,2025-02-15,C1589,Meena Mohan,meena.mohan12@outlook.com,8596878821,Madurai,Groundnut Oil,Grocery,-1.0,191.9,0.1,Card,Online,Returned,3.0,Online,False,False,invalid_quantity
+ORD109312,2024-07-23,2024-07-27,C1090,Lakshmi Sundar,lakshmi.sundar33@outlook.com,9122318891,Chennai,Wheat Flour,Grocery,9999.0,50.59,0.2,UPI,Direct Sales,Shipped,3.0,Online,False,False,invalid_quantity
+ORD103881,2025-12-28,2026-01-02,C1971,Deepa Sundar,deepa.sundar19@yahoo.com,6831720845,Madurai,Cotton Fabric,Furnishing,,286.6,0.05,Card,Online,Delivered,4.0,Online,False,False,missing_quantity
+ORD103143,2031-05-14,,C1389,Nithya Krishnan,nithya.krishnan64@gmail.com,8285830815,Madurai,Face Wash,Personal Care,5.0,181.15,0.05,Net Banking,Direct Sales,Delivered,5.0,Online,False,False,order_date_out_of_range
+ORD100851,,2024-03-17,C1676,Sowmya Pandian,sowmya.pandian69@outlook.com,7378501916,Chennai,Green Tea,Beverages,8.0,253.29,0.1,Card,Online,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD107266,,2024-08-19,C3642,Divya Krishnan,divya.krishnan80@yahoo.com,6668892820,Tiruchirappalli,Fruit Juice,Beverages,2.0,112.92,0.2,Card,Direct Sales,Returned,1.0,Online,False,False,missing_or_invalid_order_date
+ORD105804,2025-09-09,2025-09-16,C1430,Kavya Mohan,kavya.mohan75@gmail.com,9324044273,Coimbatore,Turmeric Powder,Grocery,,87.96,0.05,UPI,Online,Delivered,1.0,Online,False,False,missing_quantity
+ORD107506,2025-02-02,2025-02-05,C1985,Ravi Mohan,ravi.mohan74@outlook.com,6942903650,Erode,Silk Fabric,Furnishing,,593.17,0.15,UPI,Direct Sales,Pending,1.0,Online,False,False,missing_quantity
+ORD101601,,2024-06-05,C3397,Meena Raj,meena.raj12@yahoo.com,8011107827,Coimbatore,Cola 2L,Beverages,18.0,98.72,0.0,Cash,Online,Pending,,Cash,False,True,missing_or_invalid_order_date
+ORD109004,2024-07-14,2024-07-21,C3964,Gowtham Sundar,gowtham.sundar39@gmail.com,6084583176,Chennai,Fruit Juice,Beverages,,109.86,0.05,Card,Direct Sales,Returned,2.0,Online,False,False,missing_quantity
+ORD110635,2025-02-24,2025-02-28,C2347,Unknown,karthik.devi82@gmail.com,6123054201,Coimbatore,,,15.0,225.41,0.2,Cash,Online,Delivered,4.5,Cash,False,False,missing_product
+ORD103757,2024-04-14,2024-04-19,C3302,Revathi Selvam,revathi.selvam27@yahoo.com,7430203703,Madurai,Shampoo,Personal Care,9999.0,211.03,0.1,UPI,Online,Shipped,3.0,Online,False,False,invalid_quantity
+ORD111611,2024-09-01,2024-09-03,C3876,Arun Krishnan,arun.krishnan66@yahoo.com,9737694222,Madurai,Cola 2L,Beverages,-5.0,90.65,0.1,UPI,Direct Sales,Returned,4.0,Online,False,False,invalid_quantity
+ORD110723,,2025-12-05,C2385,Divya Krishnan,divya.krishnan30@gmail.com,7672528451,Chennai,Carpet Roll,Furnishing,8.0,884.95,0.1,Cash,Direct Sales,Delivered,,Cash,False,False,missing_or_invalid_order_date
+ORD108510,2025-11-21,2025-11-26,C2277,Harish Sundar,harish.sundar87@gmail.com,6362734744,Coimbatore,Toothpaste,Personal Care,0.0,103.67,0.0,UPI,Online,Delivered,2.0,Online,False,False,invalid_quantity
+ORD108168,,2024-05-25,C3630,Deepa Pandian,deepa.pandian94@outlook.com,6310956293,Salem,Cooking Oil,Grocery,16.0,161.39,0.0,Cash,Direct Sales,Pending,3.0,Cash,False,False,missing_or_invalid_order_date
+ORD106522,2024-12-22,2024-12-28,C3596,Sowmya Krishnan,sowmya.krishnan70@yahoo.com,7314225600,Tirunelveli,Silk Fabric,Furnishing,0.0,696.15,0.0,UPI,Online,Pending,4.0,Online,False,True,invalid_quantity
+ORD110468,2025-07-17,2025-07-21,C3306,Divya Nathan,divya.nathan22@yahoo.com,7074367087,Chennai,Fruit Juice,Beverages,,106.91,0.2,Cash,Direct Sales,Cancelled,3.0,Cash,False,False,missing_quantity
+ORD111643,,2024-12-01,C3532,Kavya Raj,kavya.raj22@gmail.com,9460801415,Tirunelveli,Green Tea,Beverages,7.0,280.16,0.15,UPI,Direct Sales,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD105220,2025-05-27,2025-06-03,C1790,Priya Pandian,priya.pandian13@outlook.com,7368688329,Chennai,Turmeric Powder,Grocery,-5.0,82.82,0.0,Cash,Wholesaler,Pending,2.0,Cash,False,False,invalid_quantity
+ORD107269,2024-08-06,2024-08-09,C3728,Vijay Raj,vijay.raj2@outlook.com,6310000334,Erode,Face Wash,Personal Care,,184.86,0.0,Cash,Direct Sales,Pending,,Cash,False,False,missing_quantity
+ORD111101,2024-06-01,2024-06-07,C2120,Kavya Nathan,kavya.nathan29@outlook.com,9898127413,Coimbatore,Groundnut Oil,Grocery,,195.72,0.0,UPI,Direct Sales,Delivered,4.0,Online,False,False,missing_quantity
+ORD101654,,2025-09-12,C2824,Priya Kumar,priya.kumar10@yahoo.com,8182986629,Tirunelveli,Silk Fabric,Furnishing,7.0,603.42,0.05,UPI,Direct Sales,Returned,5.0,Online,False,False,missing_or_invalid_order_date
+ORD102901,,2025-08-16,C2918,Vijay Mohan,vijay.mohan90@outlook.com,8082683301,Coimbatore,Green Tea,Beverages,13.0,280.88,0.0,Cash,Direct Sales,Delivered,5.0,Cash,False,True,missing_or_invalid_order_date
+ORD104490,,2025-06-11,C3475,Gowtham Kumar,gowtham.kumar50@yahoo.com,9045127023,Chennai,Silk Fabric,Furnishing,11.0,608.41,0.0,Cash,Online,Delivered,4.0,Cash,False,False,missing_or_invalid_order_date
+ORD110310,2024-08-07,2024-08-08,C2617,Vijay Krishnan,vijay.krishnan18@yahoo.com,,Tirunelveli,Sugar,Grocery,9999.0,49.97,0.1,UPI,Direct Sales,Returned,,Online,False,False,invalid_quantity
+ORD102004,2025-04-11,2025-04-14,C1305,Karthik Selvam,karthik.selvam24@yahoo.com,7292849312,Tiruchirappalli,Fruit Juice,Beverages,,116.06,0.05,UPI,Wholesaler,Delivered,5.0,Online,False,False,missing_quantity
+ORD100895,2024-02-20,2024-02-27,C3760,Priya Devi,priya.devi82@gmail.com,6693079429,Chennai,Soap Pack,Personal Care,,110.97,0.1,Cash,Online,Delivered,5.0,Cash,False,False,missing_quantity
+ORD100949,2025-04-06,2025-04-11,C3357,Revathi Mohan,revathi.mohan89@yahoo.com,6208190920,Chennai,Groundnut Oil,Grocery,,204.83,0.0,Cash,Online,Delivered,4.0,Cash,False,False,missing_quantity
+ORD109146,,2025-02-26,C3093,Naveen Pandian,naveen.pandian57@outlook.com,8347804979,Erode,Cola 2L,Beverages,2.0,98.0,0.05,UPI,Direct Sales,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD103470,2031-05-14,,C2387,Arun Devi,arun.devi64@yahoo.com,8114101999,Madurai,Cotton Fabric,Furnishing,13.0,320.56,0.1,Card,Online,Delivered,2.0,Online,False,False,order_date_out_of_range
+ORD102695,,2024-02-16,C3304,Bala Raj,bala.raj66@outlook.com,7949046130,Madurai,Sugar,Grocery,16.0,47.9,0.2,UPI,Wholesaler,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD103706,2025-01-08,2025-01-14,C2210,Harish Sundar,harish.sundar26@gmail.com,6909323352,Madurai,Silk Fabric,Furnishing,18.0,672.66,1.5,Net Banking,Direct Sales,Delivered,3.0,Online,False,False,invalid_discount
+ORD108123,2024-08-03,2024-08-07,C1430,Revathi Kumar,revathi.kumar6@outlook.com,7663422471,Coimbatore,Cola 2L,Beverages,-1.0,90.84,0.1,Cash,Online,Shipped,3.0,Cash,False,False,invalid_quantity
+ORD109285,2031-05-14,,C1227,Vijay Kumar,vijay.kumar69@yahoo.com,6401944768,Erode,Cooking Oil,Grocery,9.0,149.29,0.15,Card,Direct Sales,Shipped,5.0,Online,False,False,order_date_out_of_range
+ORD106089,,2025-07-22,C1368,Gowtham Krishnan,gowtham.krishnan31@yahoo.com,7899987386,Vellore,Cola 2L,Beverages,13.0,92.06,0.05,Net Banking,Direct Sales,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD111153,2024-12-09,2024-12-16,C1375,Naveen Devi,naveen.devi82@outlook.com,8132310729,Chennai,Floor Cleaner,Household,,146.02,0.0,Cash,Wholesaler,Returned,5.0,Cash,False,False,missing_quantity
+ORD101869,,2025-07-25,C3913,Suresh Kumar,suresh.kumar14@outlook.com,9603609673,Coimbatore,Fruit Juice,Beverages,13.0,114.27,0.0,UPI,Direct Sales,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD111313,2025-06-05,2025-06-11,C1501,Nithya Iyer,nithya.iyer68@yahoo.com,6199476629,Tiruchirappalli,Detergent,Household,,248.8,0.0,Net Banking,Wholesaler,Delivered,5.0,Online,False,False,missing_quantity
+ORD104392,2025-03-19,2025-03-26,C3462,Priya Raj,priya.raj74@outlook.com,8142713877,Madurai,Plastic Mat,Household,,182.75,0.1,UPI,Direct Sales,Delivered,4.0,Online,False,False,missing_quantity
+ORD101715,2025-12-02,2025-12-05,C2780,Gowtham Raj,gowtham.raj25@gmail.com,9502369246,Tiruchirappalli,Coffee Powder,Beverages,,309.08,0.0,Card,Direct Sales,Cancelled,,Online,False,False,missing_quantity
+ORD104378,2024-02-13,2024-02-16,C3460,Revathi Devi,revathi.devi29@yahoo.com,7466671915,Madurai,Silk Fabric,Furnishing,,642.78,0.0,Card,Online,Delivered,4.0,Online,False,False,missing_quantity
+ORD107055,,2025-09-13,C2775,Arun Nathan,arun.nathan84@outlook.com,9740000474,Chennai,Silk Fabric,Furnishing,6.0,607.16,0.05,UPI,Direct Sales,Cancelled,5.0,Online,False,False,missing_or_invalid_order_date
+ORD109166,,2025-05-17,C2209,Nithya Sundar,nithya.sundar46@outlook.com,8344001095,Madurai,Cola 2L,Beverages,,84.49,0.1,Cash,Wholesaler,Delivered,4.0,Cash,False,False,missing_or_invalid_order_date
+ORD104068,2031-05-14,,C3529,Divya Raj,divya.raj30@outlook.com,9648550692,Madurai,Cola 2L,Beverages,4.0,84.97,0.15,Card,Direct Sales,Pending,4.0,Online,False,False,order_date_out_of_range
+ORD106716,2024-10-01,2024-10-02,C1428,Anitha Pandian,anitha.pandian83@yahoo.com,8802460641,Tiruchirappalli,Face Wash,Personal Care,,175.76,0.0,Cash,Online,Delivered,5.0,Cash,False,False,missing_quantity
+ORD109860,2025-06-22,2025-06-27,C2221,Anitha Krishnan,anitha.krishnan50@gmail.com,9308916697,Chennai,Shampoo,Personal Care,,204.68,0.15,Cash,Online,Delivered,5.0,Cash,False,False,missing_quantity
+ORD111882,2025-07-30,2025-08-06,C2916,Arun Sundar,arun.sundar42@yahoo.com,8284938419,Chennai,Soap Pack,Personal Care,9999.0,121.0,0.0,Cash,Wholesaler,Delivered,5.0,Cash,False,False,invalid_quantity
+ORD111689,2024-03-20,2024-03-23,C1261,Ravi Kumar,ravi.kumar72@yahoo.com,7040079319,Chennai,Cooking Oil,Grocery,,152.94,0.0,UPI,Online,Delivered,4.0,Online,False,False,missing_quantity
+ORD100003,2025-08-06,2025-08-10,C2263,Meena Kumar,meena.kumar10@outlook.com,9462282287,Tiruchirappalli,Wheat Flour,Grocery,,48.43,0.1,Card,Online,Pending,3.0,Online,False,False,missing_quantity
+ORD110683,2024-02-09,2024-02-16,C1505,Karthik Sundar,karthik.sundar85@outlook.com,9484777853,Erode,,,15.0,184.41,0.1,UPI,Online,Delivered,4.0,Online,False,False,missing_product
+ORD101002,2024-04-19,2024-04-26,C1291,Manoj Iyer,manoj.iyer62@outlook.com,8378955933,Tiruchirappalli,Face Wash,Personal Care,,178.45,0.0,UPI,Wholesaler,Delivered,4.0,Online,False,False,missing_quantity
+ORD108129,2025-06-28,2025-07-05,C1516,Arun Iyer,arun.iyer58@yahoo.com,9916149434,Coimbatore,Rubber Mat,Household,,210.77,0.1,Cash,Wholesaler,Cancelled,,Cash,False,False,missing_quantity
+ORD111479,,2024-03-25,C3008,Naveen Kumar,naveen.kumar25@outlook.com,9551066608,Chennai,Sugar,Grocery,6.0,49.02,0.0,Card,Online,Cancelled,5.0,Online,False,False,missing_or_invalid_order_date
+ORD111625,2024-01-11,2024-01-18,C2556,Suresh Mohan,suresh.mohan17@outlook.com,7143302423,Chennai,Toothpaste,Personal Care,,98.99,0.0,UPI,Online,Delivered,3.0,Online,False,False,missing_quantity
+ORD111665,2024-06-25,2024-06-27,C3269,Ravi Kumar,ravi.kumar69@gmail.com,8862473772,Salem,,,3.0,80.29,0.0,UPI,Wholesaler,Delivered,2.0,Online,False,False,missing_product
+ORD109897,2025-03-11,2025-03-17,C1293,Harish Selvam,harish.selvam88@outlook.com,7774683953,Madurai,Toothpaste,Personal Care,6.0,88.96,1.2,Card,Direct Sales,Delivered,3.0,Online,False,False,invalid_discount
+ORD109323,2025-02-05,2025-02-11,C2942,Nithya Raj,nithya.raj83@yahoo.com,6638178881,Chennai,Detergent,Household,,210.51,0.1,UPI,Direct Sales,Delivered,3.0,Online,False,False,missing_quantity
+ORD108722,2024-01-23,2024-01-28,C2475,Vijay Devi,vijay.devi46@yahoo.com,,Chennai,Fruit Juice,Beverages,-1.0,114.9,0.0,Card,Online,Delivered,3.0,Online,False,False,invalid_quantity
+ORD105833,2025-09-05,2025-09-07,C3590,Bala Selvam,bala.selvam62@outlook.com,7653183084,Tirunelveli,Cotton Fabric,Furnishing,9999.0,306.36,0.05,Cash,Direct Sales,Delivered,,Cash,False,False,invalid_quantity
+ORD102690,,2024-07-28,C1212,Deepa Sundar,deepa.sundar64@yahoo.com,7427328965,Salem,Cola 2L,Beverages,1.0,90.11,0.0,Card,Online,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD106775,2025-06-10,2025-06-14,C3887,Lakshmi Devi,lakshmi.devi40@outlook.com,8700386775,Coimbatore,Detergent,Household,,209.4,0.05,Cash,Online,Delivered,5.0,Cash,False,False,missing_quantity
+ORD110175,,2025-06-12,C3476,Unknown,bala.kumar89@gmail.com,7033909607,Erode,Wheat Flour,Grocery,17.0,54.53,0.0,UPI,Online,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD104239,,2024-04-23,C3264,Sowmya Devi,sowmya.devi18@outlook.com,7809332172,Tiruchirappalli,Cotton Fabric,Furnishing,10.0,303.87,0.1,Card,Online,Shipped,5.0,Online,False,False,missing_or_invalid_order_date
+ORD107229,2024-11-27,2024-12-03,C2961,Manoj Sundar,,9356281689,Chennai,Soap Pack,Personal Care,,125.63,0.0,Card,Online,Delivered,4.0,Online,False,False,missing_quantity
+ORD109935,2031-05-14,,C2824,Naveen Iyer,naveen.iyer39@outlook.com,9306429292,Salem,Turmeric Powder,Grocery,3.0,76.54,0.1,UPI,Direct Sales,Delivered,4.0,Online,False,False,order_date_out_of_range
+ORD106950,2024-08-04,2024-08-06,C3695,Deepa Pandian,deepa.pandian58@gmail.com,6992920671,Chennai,Toothpaste,Personal Care,,92.89,0.0,Net Banking,Online,Pending,4.0,Online,False,True,missing_quantity
+ORD101262,2024-11-09,2024-11-16,C2971,Suresh Raj,suresh.raj66@gmail.com,7339537261,Chennai,Wheat Flour,Grocery,-5.0,52.49,0.1,UPI,Wholesaler,Delivered,5.0,Online,False,False,invalid_quantity
+ORD106782,2025-07-15,2025-07-16,C2289,Suresh Pandian,suresh.pandian85@outlook.com,6960658110,Erode,Sugar,Grocery,,48.81,0.1,Card,Online,Delivered,5.0,Online,False,False,missing_quantity
+ORD105011,2025-06-28,2025-07-05,C3425,Harish Raj,harish.raj96@yahoo.com,7743630222,Tirunelveli,Carpet Roll,Furnishing,-5.0,1017.06,0.15,Card,Direct Sales,Cancelled,4.0,Online,False,False,invalid_quantity
+ORD101535,,2025-10-14,C3800,Arun Krishnan,arun.krishnan90@yahoo.com,8780078573,Chennai,Plastic Mat,Household,,196.62,0.1,Cash,Online,Delivered,4.0,Cash,False,False,missing_or_invalid_order_date
+ORD104867,2025-10-11,2025-10-18,C2309,Deepa Krishnan,deepa.krishnan97@gmail.com,6061868566,Madurai,Turmeric Powder,Grocery,0.0,77.38,0.0,Cash,Direct Sales,Cancelled,4.0,Cash,False,False,invalid_quantity
+ORD102067,,2025-08-28,C3908,Lakshmi Pandian,lakshmi.pandian76@yahoo.com,6373224395,Coimbatore,Detergent,Household,19.0,226.0,0.05,Net Banking,Direct Sales,Cancelled,3.0,Online,False,False,missing_or_invalid_order_date
+ORD104841,,2025-03-20,C1884,Manoj Iyer,manoj.iyer51@outlook.com,9293771826,Salem,Rubber Mat,Household,10.0,225.95,0.05,UPI,Direct Sales,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD102638,2025-04-20,2025-04-23,C1926,Divya Nathan,divya.nathan16@gmail.com,6815042826,Chennai,Silk Fabric,Furnishing,,644.75,0.0,UPI,Direct Sales,Delivered,5.0,Online,False,False,missing_quantity
+ORD105527,2025-10-24,2025-10-29,C1228,Karthik Mohan,karthik.mohan82@outlook.com,8274634852,Salem,,,7.0,88.8,0.0,Net Banking,Direct Sales,Delivered,4.0,Online,False,False,missing_product
+ORD110485,,2025-06-19,C1908,Divya Devi,divya.devi71@yahoo.com,6274257443,Tirunelveli,Turmeric Powder,Grocery,11.0,92.6,0.15,UPI,Online,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD100860,2025-10-13,2025-10-18,C2685,Lakshmi Raj,lakshmi.raj62@outlook.com,9382845933,Tirunelveli,Floor Cleaner,Household,,141.52,0.1,Cash,Direct Sales,Delivered,3.0,Cash,False,False,missing_quantity
+ORD104242,2024-12-17,2024-12-23,C1198,Gowtham Kumar,gowtham.kumar5@outlook.com,8309283841,Tirunelveli,Green Tea,Beverages,4.0,246.25,1.2,Card,Direct Sales,Pending,4.0,Online,False,False,invalid_discount
+ORD101734,,2025-04-13,C3912,Manoj Selvam,manoj.selvam33@yahoo.com,9905237872,Madurai,Coffee Powder,Beverages,7.0,361.99,0.2,Net Banking,Direct Sales,Delivered,,Online,False,False,missing_or_invalid_order_date
+ORD111914,,2024-10-10,C2869,Lakshmi Krishnan,lakshmi.krishnan91@outlook.com,6746393049,Coimbatore,Carpet Roll,Furnishing,1.0,944.0,0.15,UPI,Online,Pending,4.0,Online,False,False,missing_or_invalid_order_date
+ORD102006,,2025-09-13,C3449,Vijay Selvam,vijay.selvam15@yahoo.com,8048981442,Salem,Wheat Flour,Grocery,4.0,52.47,0.1,Net Banking,Online,Delivered,2.0,Online,False,False,missing_or_invalid_order_date
+ORD101647,2025-01-17,2025-01-18,C3192,Anitha Iyer,anitha.iyer77@yahoo.com,7498100246,Tiruchirappalli,Toothpaste,Personal Care,15.0,92.82,1.5,Net Banking,Wholesaler,Delivered,5.0,Online,False,False,invalid_discount
+ORD107439,2025-01-03,2025-01-08,C2044,Kavya Devi,kavya.devi86@yahoo.com,6409745777,Coimbatore,Cooking Oil,Grocery,-1.0,147.78,0.05,Card,Online,Delivered,3.0,Online,False,False,invalid_quantity
+ORD111908,2025-07-10,2025-07-12,C3536,Kavya Nathan,kavya.nathan13@outlook.com,8254457232,Coimbatore,Shampoo,Personal Care,,220.66,0.0,Cash,Online,Delivered,5.0,Cash,False,False,missing_quantity
+ORD108905,2024-01-03,2024-01-05,C1021,Naveen Krishnan,naveen.krishnan40@gmail.com,7340533169,Vellore,Toothpaste,Personal Care,,97.73,0.0,UPI,Direct Sales,Shipped,4.0,Online,False,False,missing_quantity
+ORD101918,,2024-12-22,C2250,Sowmya Krishnan,sowmya.krishnan46@outlook.com,6716172420,Tirunelveli,Cooking Oil,Grocery,12.0,173.75,0.2,Net Banking,Direct Sales,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD109687,2025-05-16,2025-05-18,C2222,Arun Selvam,arun.selvam85@outlook.com,7555079955,Chennai,Wheat Flour,Grocery,5.0,49.94,1.5,UPI,Direct Sales,Delivered,4.0,Online,False,False,invalid_discount
+ORD100979,2024-04-20,2024-04-21,C2132,Deepa Sundar,deepa.sundar90@yahoo.com,9042221732,Tirunelveli,,,,182.18,0.1,UPI,Direct Sales,Shipped,3.0,Online,False,False,missing_quantity
+ORD108370,,2024-05-31,C1877,Arun Kumar,arun.kumar72@yahoo.com,7619396561,Vellore,Floor Cleaner,Household,9.0,154.0,0.1,Cash,Direct Sales,Delivered,4.0,Cash,False,False,missing_or_invalid_order_date
+ORD109478,2025-02-23,2025-02-24,C3549,Kavya Iyer,kavya.iyer37@outlook.com,7256944341,Salem,,,20.0,175.2,0.05,Cash,Online,Delivered,4.0,Cash,False,False,missing_product
+ORD106264,2025-01-22,2025-01-27,C2735,Ravi Sundar,ravi.sundar10@outlook.com,8078478135,Madurai,Shampoo,Personal Care,-5.0,219.3,0.0,Card,Direct Sales,Returned,4.0,Online,False,False,invalid_quantity
+ORD101576,2024-01-26,2024-01-27,C1743,Divya Iyer,divya.iyer4@outlook.com,6788913103,Madurai,Shampoo,Personal Care,9999.0,226.91,0.0,Cash,Direct Sales,Delivered,4.0,Cash,False,False,invalid_quantity
+ORD107635,2025-08-07,2025-08-08,C2609,Harish Kumar,harish.kumar13@outlook.com,9971440694,Madurai,Groundnut Oil,Grocery,,179.17,0.05,Cash,Direct Sales,Delivered,4.0,Cash,False,False,missing_quantity
+ORD109128,2025-04-08,2025-04-11,C3624,Kavya Devi,kavya.devi14@yahoo.com,6088691903,Chennai,Carpet Roll,Furnishing,,888.28,0.0,Cash,Wholesaler,Returned,2.0,Cash,False,False,missing_quantity
+ORD100136,2025-09-13,2025-09-18,C1364,Nithya Selvam,nithya.selvam94@outlook.com,8317232661,Chennai,Soap Pack,Personal Care,,130.97,0.05,UPI,Online,Pending,3.0,Online,False,False,missing_quantity
+ORD104439,,2025-11-26,C1600,Deepa Kumar,deepa.kumar72@outlook.com,8804436665,Chennai,Turmeric Powder,Grocery,11.0,83.66,0.05,Cash,Wholesaler,Delivered,5.0,Cash,False,False,missing_or_invalid_order_date
+ORD107957,,2023-12-01,C3316,Vijay Pandian,vijay.pandian11@outlook.com,8242094788,Salem,Cooking Oil,Grocery,4.0,156.47,0.2,UPI,Wholesaler,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD104194,2025-09-15,2025-09-18,C3769,Deepa Kumar,deepa.kumar34@yahoo.com,9912160703,Tirunelveli,Face Wash,Personal Care,0.0,157.52,0.05,Cash,Online,Delivered,3.0,Cash,False,False,invalid_quantity
+ORD110351,,2025-11-04,C2618,Harish Krishnan,harish.krishnan53@outlook.com,8090306960,Vellore,Plastic Mat,Household,8.0,179.74,0.2,Cash,Online,Delivered,5.0,Cash,False,False,missing_or_invalid_order_date
+ORD102123,2025-08-15,2025-08-22,C1662,Sowmya Nathan,sowmya.nathan74@outlook.com,6524559858,Chennai,Soap Pack,Personal Care,,112.69,0.1,UPI,Online,Delivered,,Online,False,False,missing_quantity
+ORD103593,2025-05-26,2025-05-29,C1033,Nithya Iyer,nithya.iyer22@gmail.com,9962616829,Chennai,Face Wash,Personal Care,,179.81,0.0,UPI,Wholesaler,Delivered,3.0,Online,False,False,missing_quantity
+ORD111644,,2025-04-15,C3413,Naveen Kumar,naveen.kumar19@outlook.com,9386782205,Madurai,Cooking Oil,Grocery,11.0,149.21,0.05,Cash,Direct Sales,Delivered,4.0,Cash,False,False,missing_or_invalid_order_date
+ORD111496,2024-11-19,2024-11-26,C2297,Sowmya Mohan,sowmya.mohan66@outlook.com,6266699643,Coimbatore,Wheat Flour,Grocery,,56.0,0.05,Cash,Online,Delivered,5.0,Cash,False,False,missing_quantity
+ORD102574,,2023-12-01,C3447,Karthik Krishnan,karthik.krishnan19@outlook.com,9661444146,Salem,Fruit Juice,Beverages,17.0,119.92,0.15,UPI,Online,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD102889,,2024-04-09,C1263,Priya Iyer,priya.iyer42@outlook.com,7469454415,Chennai,Silk Fabric,Furnishing,20.0,580.62,0.0,Net Banking,Direct Sales,Delivered,3.0,Online,False,True,missing_or_invalid_order_date
+ORD108331,2024-08-13,2024-08-14,C2062,Gowtham Devi,gowtham.devi73@gmail.com,7577494136,Tirunelveli,Cotton Fabric,Furnishing,,317.36,0.05,Cash,Direct Sales,Delivered,,Cash,False,False,missing_quantity
+ORD110894,2025-10-13,2025-10-15,C3741,Meena Krishnan,meena.krishnan63@yahoo.com,7818888160,Tiruchirappalli,Wheat Flour,Grocery,,47.58,0.05,Card,Direct Sales,Delivered,4.0,Online,False,False,missing_quantity
+ORD109149,2025-07-22,2025-07-25,C2661,Nithya Raj,nithya.raj35@outlook.com,7951896909,Salem,Green Tea,Beverages,0.0,283.23,0.1,Card,Online,Shipped,5.0,Online,False,False,invalid_quantity
+ORD104398,,2026-01-01,C2831,Bala Krishnan,bala.krishnan93@yahoo.com,6313091228,Salem,Carpet Roll,Furnishing,1.0,1026.05,0.2,Cash,Direct Sales,Delivered,5.0,Cash,False,False,missing_or_invalid_order_date
+ORD101328,2031-05-14,,C2560,Manoj Mohan,manoj.mohan74@gmail.com,9896412010,Tirunelveli,Toothpaste,Personal Care,,90.76,0.1,Cash,Direct Sales,Delivered,,Cash,False,False,order_date_out_of_range
+ORD105754,2025-01-25,2025-01-29,C3351,Revathi Pandian,revathi.pandian82@yahoo.com,6981552476,Chennai,Rubber Mat,Household,-5.0,227.0,0.1,Card,Direct Sales,Pending,2.0,Online,False,False,invalid_quantity
+ORD110016,2025-03-21,2025-03-24,C1705,Gowtham Mohan,,8260719707,Vellore,Green Tea,Beverages,0.0,234.16,0.0,Cash,Wholesaler,Delivered,4.0,Cash,False,False,invalid_quantity
+ORD102076,2024-09-04,2024-09-08,C3901,Anitha Selvam,anitha.selvam12@yahoo.com,8253986380,Coimbatore,Cooking Oil,Grocery,0.0,144.28,0.05,Cash,Direct Sales,Delivered,1.0,Cash,False,False,invalid_quantity
+ORD106436,2025-01-02,,C1599,Vijay Mohan,vijay.mohan96@outlook.com,6939316391,Chennai,Green Tea,Beverages,,239.03,0.0,Card,Wholesaler,Returned,,Online,False,True,missing_quantity
+ORD110372,2024-08-04,2024-08-05,C1320,Arun Devi,arun.devi81@gmail.com,8243231307,Tirunelveli,Turmeric Powder,Grocery,0.0,91.65,0.0,UPI,Direct Sales,Delivered,4.0,Online,False,False,invalid_quantity
+ORD108389,2024-01-01,2024-01-08,C1651,Bala Kumar,bala.kumar27@gmail.com,6057353382,Coimbatore,Groundnut Oil,Grocery,,172.97,0.15,UPI,Wholesaler,Delivered,5.0,Online,False,False,missing_quantity
+ORD105300,2025-05-28,2025-05-30,C1612,Karthik Kumar,karthik.kumar10@yahoo.com,7924978743,Chennai,Carpet Roll,Furnishing,,950.03,0.0,UPI,Online,Delivered,5.0,Online,False,False,missing_quantity
+ORD105729,2024-03-31,2024-04-04,C2975,Ravi Mohan,ravi.mohan8@outlook.com,7442842334,Madurai,Wheat Flour,Grocery,,48.68,0.1,Net Banking,Wholesaler,Returned,5.0,Online,False,False,missing_quantity
+ORD108717,2025-05-10,2025-05-15,C3428,Anitha Raj,anitha.raj88@outlook.com,6343830755,Chennai,Cooking Oil,Grocery,0.0,167.73,0.1,Card,Wholesaler,Delivered,3.0,Online,False,False,invalid_quantity
+ORD102894,,2024-03-08,C2636,Suresh Mohan,suresh.mohan33@outlook.com,8991043642,Madurai,Groundnut Oil,Grocery,19.0,185.96,0.0,Cash,Direct Sales,Delivered,5.0,Cash,False,False,missing_or_invalid_order_date
+ORD109946,2024-11-01,2024-11-02,C2157,Lakshmi Kumar,lakshmi.kumar8@yahoo.com,7464816484,Vellore,Toothpaste,Personal Care,-5.0,85.72,0.1,Cash,Online,Delivered,3.0,Cash,False,False,invalid_quantity
+ORD104941,,2025-06-22,C3457,Meena Devi,meena.devi88@gmail.com,6045675586,Chennai,Wheat Flour,Grocery,3.0,52.08,0.1,Cash,Online,Delivered,3.0,Cash,True,False,missing_or_invalid_order_date
+ORD102050,2025-02-28,2025-03-07,C3370,Kavya Selvam,kavya.selvam70@yahoo.com,6532262920,Madurai,Silk Fabric,Furnishing,,626.33,0.05,UPI,Online,Delivered,5.0,Online,False,False,missing_quantity
+ORD100825,2025-12-19,2025-12-25,C1170,Kavya Krishnan,kavya.krishnan46@outlook.com,8840046344,Madurai,Carpet Roll,Furnishing,-5.0,961.08,0.05,Cash,Online,Delivered,5.0,Cash,False,False,invalid_quantity
+ORD105908,2025-11-02,2025-11-08,C1459,Manoj Raj,manoj.raj61@outlook.com,9296481859,Chennai,Fruit Juice,Beverages,,107.91,0.1,Cash,Direct Sales,Shipped,1.0,Cash,False,False,missing_quantity
+ORD103569,2024-02-28,2024-03-05,C3573,Revathi Raj,revathi.raj71@outlook.com,6836058655,Vellore,Cotton Fabric,Furnishing,,318.2,0.15,Net Banking,Online,Delivered,5.0,Online,False,False,missing_quantity
+ORD104528,2025-10-22,2025-10-23,C1350,Deepa Krishnan,deepa.krishnan25@yahoo.com,7382463277,Vellore,Wheat Flour,Grocery,9999.0,47.94,0.15,Net Banking,Wholesaler,Delivered,4.0,Online,False,False,invalid_quantity
+ORD107935,2024-06-16,2024-06-17,C1968,Kavya Devi,kavya.devi18@yahoo.com,8074850096,Salem,Silk Fabric,Furnishing,,629.12,0.0,Cash,Wholesaler,Delivered,4.0,Cash,False,False,missing_quantity
+ORD104833,2025-08-26,,C1841,Suresh Devi,suresh.devi6@gmail.com,8667892348,Coimbatore,Cotton Fabric,Furnishing,,321.43,0.15,Card,Online,Returned,1.0,Online,False,False,missing_quantity
+ORD104899,2024-09-21,2024-09-28,C1230,Arun Kumar,arun.kumar88@outlook.com,9116240883,Tiruchirappalli,Face Wash,Personal Care,9999.0,161.14,0.0,Card,Direct Sales,Delivered,4.0,Online,False,False,invalid_quantity
+ORD106113,2025-09-18,2025-09-19,C3819,Meena Raj,meena.raj22@gmail.com,8583779939,Chennai,Soap Pack,Personal Care,,112.01,0.05,Card,Online,Delivered,2.0,Online,False,False,missing_quantity
+ORD108648,2024-09-19,2024-09-22,C3276,Anitha Selvam,anitha.selvam66@gmail.com,9890158306,Tiruchirappalli,Green Tea,Beverages,,280.46,0.15,Card,Direct Sales,Delivered,,Online,False,False,missing_quantity
+ORD100243,,2024-08-21,C3675,Nithya Iyer,nithya.iyer51@yahoo.com,9704157116,Salem,Soap Pack,Personal Care,17.0,127.0,0.1,UPI,Wholesaler,Cancelled,5.0,Online,False,False,missing_or_invalid_order_date
+ORD101364,2025-12-20,2025-12-25,C2669,Naveen Nathan,naveen.nathan70@gmail.com,9126824944,Chennai,Face Wash,Personal Care,,163.95,0.15,UPI,Wholesaler,Shipped,5.0,Online,False,False,missing_quantity
+ORD109712,,2025-12-03,C1013,Suresh Nathan,suresh.nathan91@yahoo.com,6178997856,Vellore,Shampoo,Personal Care,4.0,207.1,0.2,Cash,Online,Delivered,3.0,Cash,False,False,missing_or_invalid_order_date
+ORD103425,2025-03-21,2025-03-24,C3466,Vijay Selvam,vijay.selvam73@outlook.com,6674008761,Salem,Floor Cleaner,Household,,158.44,0.05,Net Banking,Online,Delivered,2.0,Online,False,False,missing_quantity
+ORD101953,2024-04-19,2024-04-24,C1646,Manoj Devi,manoj.devi78@outlook.com,6366898596,Tiruchirappalli,,,5.0,145.87,0.0,Card,Direct Sales,Pending,5.0,Online,False,False,missing_product
+ORD102259,2025-05-23,2025-05-29,C2705,Meena Devi,meena.devi40@outlook.com,9098968332,Coimbatore,,,9.0,152.02,0.0,Cash,Online,Delivered,4.0,Cash,False,False,missing_product
+ORD111491,,2025-05-06,C2002,Naveen Nathan,naveen.nathan70@yahoo.com,8251869227,Madurai,Carpet Roll,Furnishing,7.0,992.73,0.05,UPI,Direct Sales,Pending,3.0,Online,False,False,missing_or_invalid_order_date
+ORD105077,2025-01-11,2025-01-16,C3052,Meena Selvam,meena.selvam91@gmail.com,8878614036,Salem,Plastic Mat,Household,,180.72,0.05,Cash,Online,Delivered,4.0,Cash,False,False,missing_quantity
+ORD110589,2024-03-02,2024-03-09,C3976,Bala Iyer,bala.iyer89@gmail.com,7993808519,Coimbatore,Fruit Juice,Beverages,9999.0,110.12,0.1,UPI,Direct Sales,Delivered,5.0,Online,False,False,invalid_quantity
+ORD108596,2025-12-04,2025-12-06,C2628,Bala Iyer,bala.iyer87@outlook.com,8338919787,Chennai,Floor Cleaner,Household,9999.0,140.95,0.15,Net Banking,Direct Sales,Shipped,5.0,Online,False,False,invalid_quantity
+ORD103537,2025-07-22,2025-07-29,C2434,Suresh Devi,suresh.devi70@outlook.com,6933247694,Chennai,Rubber Mat,Household,,208.38,0.0,UPI,Direct Sales,Delivered,5.0,Online,False,False,missing_quantity
+ORD101644,2024-02-03,2024-02-05,C3632,Karthik Iyer,karthik.iyer56@gmail.com,6017561084,Salem,Rubber Mat,Household,-5.0,228.55,0.1,UPI,Direct Sales,Delivered,5.0,Online,False,False,invalid_quantity
+ORD106799,,2024-02-18,C1054,Divya Mohan,divya.mohan91@outlook.com,7849778625,Erode,Soap Pack,Personal Care,16.0,123.28,0.15,UPI,Wholesaler,Pending,1.0,Online,False,False,missing_or_invalid_order_date
+ORD107166,2024-10-08,2024-10-09,C1518,Meena Raj,meena.raj52@gmail.com,7962751520,Madurai,Face Wash,Personal Care,-1.0,163.95,0.0,Cash,Direct Sales,Delivered,5.0,Cash,False,False,invalid_quantity
+ORD105233,2024-12-29,2025-01-03,C2148,Ravi Selvam,ravi.selvam95@outlook.com,9090455829,Chennai,Silk Fabric,Furnishing,,681.7,0.1,UPI,Direct Sales,Cancelled,4.0,Online,False,False,missing_quantity
+ORD108506,2031-05-14,,C2661,Revathi Raj,revathi.raj39@gmail.com,9091965889,Chennai,Cooking Oil,Grocery,2.0,168.74,0.2,Cash,Wholesaler,Cancelled,4.0,Cash,False,False,order_date_out_of_range
+ORD109137,2025-11-29,2025-11-30,C1778,Karthik Raj,karthik.raj52@yahoo.com,8350093218,Vellore,Face Wash,Personal Care,15.0,166.0,1.5,Cash,Direct Sales,Delivered,5.0,Cash,False,False,invalid_discount
+ORD103655,2024-05-16,2024-05-22,C1131,Karthik Devi,karthik.devi4@outlook.com,9227153189,Coimbatore,Cooking Oil,Grocery,,170.23,0.0,Card,Direct Sales,Returned,5.0,Online,False,False,missing_quantity
+ORD110493,,2025-07-28,C1322,Deepa Sundar,deepa.sundar16@outlook.com,8533030065,Tirunelveli,Shampoo,Personal Care,,216.98,0.15,Cash,Direct Sales,Returned,5.0,Cash,False,False,missing_or_invalid_order_date
+ORD102771,2025-10-14,2025-10-18,C3117,Priya Krishnan,priya.krishnan19@outlook.com,8895231475,Chennai,Plastic Mat,Household,-5.0,196.87,0.0,Cash,Direct Sales,Delivered,4.0,Cash,False,False,invalid_quantity
+ORD101394,,2024-06-30,C2800,Priya Sundar,priya.sundar17@gmail.com,9349763377,Tiruchirappalli,Cotton Fabric,Furnishing,13.0,332.04,0.05,Cash,Direct Sales,Shipped,,Cash,False,False,missing_or_invalid_order_date
+ORD103533,,2024-10-04,C2788,Bala Krishnan,bala.krishnan65@yahoo.com,,Chennai,Floor Cleaner,Household,14.0,149.81,0.0,Cash,Direct Sales,Returned,4.0,Cash,False,False,missing_or_invalid_order_date
+ORD100679,2024-12-21,2024-12-25,C2743,Bala Devi,bala.devi9@outlook.com,6717250504,Chennai,Detergent,Household,,228.04,0.05,UPI,Online,Shipped,3.0,Online,False,False,missing_quantity
+ORD110309,2025-07-21,2025-07-25,C1940,Karthik Devi,karthik.devi87@gmail.com,7879153311,Tiruchirappalli,Carpet Roll,Furnishing,,1036.73,0.1,UPI,Online,Delivered,4.0,Online,False,False,missing_quantity
+ORD103476,,2025-10-22,C3014,Lakshmi Pandian,lakshmi.pandian78@gmail.com,7812178122,Chennai,Shampoo,Personal Care,18.0,211.98,0.0,UPI,Direct Sales,Delivered,1.0,Online,False,False,missing_or_invalid_order_date
+ORD109720,2024-05-08,2024-05-11,C2946,Kavya Sundar,kavya.sundar74@gmail.com,9583830354,Vellore,Green Tea,Beverages,,278.75,0.1,Card,Direct Sales,Shipped,4.5,Online,False,False,missing_quantity
+ORD107773,2025-10-10,2025-10-14,C3586,Harish Nathan,harish.nathan38@gmail.com,7327416717,Salem,Floor Cleaner,Household,20.0,150.69,1.5,Cash,Wholesaler,Shipped,,Cash,False,False,invalid_discount
+ORD102389,,2025-11-23,C1987,Revathi Devi,revathi.devi58@yahoo.com,6919916649,Tiruchirappalli,Coffee Powder,Beverages,19.0,344.48,0.0,Cash,Direct Sales,Shipped,4.0,Cash,False,False,missing_or_invalid_order_date
+ORD110954,,2024-03-07,C1193,Karthik Devi,karthik.devi96@gmail.com,6616202815,Chennai,Carpet Roll,Furnishing,4.0,975.15,0.1,Card,Online,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD102108,,2024-12-17,C3398,Deepa Pandian,deepa.pandian84@outlook.com,7879552259,Chennai,Groundnut Oil,Grocery,11.0,193.83,0.05,Cash,Direct Sales,Delivered,4.0,Cash,False,False,missing_or_invalid_order_date
+ORD105814,2025-03-26,2025-03-28,C1490,Gowtham Raj,gowtham.raj66@outlook.com,9720301174,Coimbatore,Face Wash,Personal Care,9999.0,174.52,0.0,Cash,Direct Sales,Delivered,4.0,Cash,False,False,invalid_quantity
+ORD106877,2024-07-06,2024-07-10,C2933,Manoj Kumar,manoj.kumar72@gmail.com,8200234255,Salem,Plastic Mat,Household,-5.0,168.48,0.0,Card,Direct Sales,Delivered,,Online,False,False,invalid_quantity
+ORD108058,2025-04-07,2025-04-10,C2905,Harish Selvam,harish.selvam40@yahoo.com,6366805199,Coimbatore,Soap Pack,Personal Care,,110.95,0.0,UPI,Direct Sales,Delivered,3.0,Online,False,False,missing_quantity
+ORD104060,2025-09-16,2025-09-21,C1989,Priya Mohan,priya.mohan11@outlook.com,8967917664,Chennai,Rubber Mat,Household,9999.0,236.88,0.0,Cash,Direct Sales,Delivered,,Cash,False,False,invalid_quantity
+ORD111938,2024-10-31,2024-11-02,C3068,Meena Nathan,meena.nathan70@outlook.com,8173593218,Chennai,Soap Pack,Personal Care,0.0,117.38,0.1,Cash,Direct Sales,Delivered,2.0,Cash,False,False,invalid_quantity
+ORD107047,2025-12-21,2025-12-24,C3338,Karthik Iyer,karthik.iyer46@outlook.com,8840266333,Madurai,Sugar,Grocery,,49.06,0.1,Card,Direct Sales,Delivered,3.0,Online,False,False,missing_quantity
+ORD102167,2024-06-16,2024-06-22,C1341,Harish Devi,harish.devi57@gmail.com,7065985344,Chennai,Green Tea,Beverages,,284.76,0.0,UPI,Wholesaler,Delivered,3.0,Online,False,False,missing_quantity
+ORD100313,2025-06-25,2025-07-01,C1413,Naveen Pandian,naveen.pandian80@outlook.com,8143629478,Madurai,Groundnut Oil,Grocery,9999.0,176.8,0.05,UPI,Online,Delivered,5.0,Online,False,False,invalid_quantity
+ORD110525,2024-11-07,2024-11-14,C1513,Gowtham Raj,gowtham.raj60@outlook.com,6297669772,Chennai,Silk Fabric,Furnishing,-5.0,641.47,0.1,Card,Online,Pending,5.0,Online,False,False,invalid_quantity
+ORD101337,2025-03-13,2025-03-17,C1262,Priya Kumar,priya.kumar16@gmail.com,8988496728,Coimbatore,Groundnut Oil,Grocery,,189.55,0.0,UPI,Online,Delivered,4.0,Online,False,False,missing_quantity
+ORD106083,2024-10-28,2024-10-31,C2685,Suresh Raj,suresh.raj72@outlook.com,8220141146,Chennai,Detergent,Household,,229.26,0.0,UPI,Direct Sales,Delivered,5.0,Online,True,False,missing_quantity
+ORD105039,2025-05-15,2025-05-19,C3850,Manoj Raj,manoj.raj36@outlook.com,9690216290,Vellore,Cotton Fabric,Furnishing,-1.0,331.56,0.2,UPI,Direct Sales,Delivered,4.0,Online,False,False,invalid_quantity
+ORD103573,2024-10-17,2024-10-24,C3012,Nithya Raj,nithya.raj86@gmail.com,9316161617,Chennai,Turmeric Powder,Grocery,,88.71,0.0,Cash,Direct Sales,Delivered,4.0,Cash,False,False,missing_quantity
+ORD106936,2025-11-01,2025-11-07,C2912,Manoj Raj,manoj.raj97@yahoo.com,6399468165,Chennai,,,12.0,154.35,0.0,UPI,Direct Sales,Delivered,3.0,Online,False,True,missing_product
+ORD107231,2024-07-25,2024-07-26,C3234,Karthik Krishnan,karthik.krishnan49@outlook.com,6246705668,Salem,Toothpaste,Personal Care,-5.0,95.98,0.05,Card,Direct Sales,Delivered,5.0,Online,False,False,invalid_quantity
+ORD107737,2024-08-10,2024-08-17,C3195,Harish Selvam,harish.selvam39@outlook.com,9724095166,Chennai,Soap Pack,Personal Care,9999.0,116.91,0.05,Cash,Direct Sales,Returned,1.0,Cash,False,False,invalid_quantity
+ORD105509,2025-03-18,2025-03-19,C1729,Anitha Kumar,,7996285782,Erode,Coffee Powder,Beverages,-5.0,327.0,0.05,Cash,Direct Sales,Delivered,5.0,Cash,False,False,invalid_quantity
+ORD108656,2024-01-30,,C2544,Karthik Sundar,karthik.sundar98@gmail.com,9060490678,Tiruchirappalli,Sugar,Grocery,,52.74,0.1,Net Banking,Wholesaler,Shipped,5.0,Online,False,False,missing_quantity
+ORD100617,2024-10-30,2024-11-06,C1404,Karthik Sundar,karthik.sundar32@yahoo.com,9760992364,Chennai,Groundnut Oil,Grocery,,203.36,0.1,Cash,Direct Sales,Shipped,4.0,Cash,False,False,missing_quantity
+ORD106753,2025-12-22,2025-12-26,C2479,Lakshmi Iyer,lakshmi.iyer22@outlook.com,6531091771,Coimbatore,Plastic Mat,Household,-1.0,167.33,0.1,UPI,Direct Sales,Delivered,4.0,Online,False,False,invalid_quantity
+ORD108431,,2025-05-02,UNKNOWN,Kavya Krishnan,kavya.krishnan68@outlook.com,9506100256,Erode,Silk Fabric,Furnishing,7.0,664.27,0.05,Card,Direct Sales,Delivered,2.0,Online,False,False,missing_or_invalid_order_date
+ORD101174,2025-03-24,2025-03-29,C3308,Bala Iyer,bala.iyer13@yahoo.com,7940298425,Madurai,Plastic Mat,Household,,174.9,0.0,Card,Direct Sales,Delivered,,Online,False,False,missing_quantity
+ORD105299,2024-01-17,2024-01-19,C2060,Manoj Iyer,manoj.iyer75@gmail.com,9284714293,Vellore,Green Tea,Beverages,,267.39,0.05,UPI,Direct Sales,Delivered,2.0,Online,False,False,missing_quantity
+ORD104716,2024-03-25,2024-03-30,C2667,Karthik Mohan,karthik.mohan36@yahoo.com,9047153378,Chennai,Coffee Powder,Beverages,,340.52,0.2,UPI,Direct Sales,Delivered,,Online,False,False,missing_quantity
+ORD104235,2031-05-14,,C3869,Meena Krishnan,meena.krishnan46@yahoo.com,8286808719,Chennai,Plastic Mat,Household,12.0,170.98,0.0,Cash,Online,Delivered,5.0,Cash,False,False,order_date_out_of_range
+ORD109921,2025-01-16,2025-01-18,C2012,Gowtham Iyer,gowtham.iyer98@gmail.com,9313221603,Vellore,Silk Fabric,Furnishing,10.0,670.86,1.5,Card,Online,Delivered,2.0,Online,False,False,invalid_discount
+ORD107315,2024-12-01,2024-12-03,C1450,Suresh Mohan,suresh.mohan79@gmail.com,7804739734,Vellore,Wheat Flour,Grocery,,49.88,0.15,Net Banking,Direct Sales,Delivered,3.0,Online,False,False,missing_quantity
+ORD100643,2025-03-13,2025-03-17,C3588,Ravi Nathan,ravi.nathan70@gmail.com,6880142887,Erode,Cooking Oil,Grocery,-5.0,154.85,0.0,Cash,Direct Sales,Delivered,4.0,Cash,False,False,invalid_quantity
+ORD102082,2031-05-14,,C2621,Kavya Iyer,kavya.iyer61@gmail.com,6662336506,Chennai,Turmeric Powder,Grocery,1.0,77.81,0.0,Cash,Wholesaler,Cancelled,,Cash,False,False,order_date_out_of_range
+ORD106539,2024-07-25,2024-07-26,C2205,Meena Devi,meena.devi41@outlook.com,7665718862,Tirunelveli,,,10.0,227.22,0.15,Net Banking,Online,Delivered,,Online,False,False,missing_product
+ORD110984,,2025-04-01,C3372,Nithya Sundar,nithya.sundar69@gmail.com,7052652205,Salem,Coffee Powder,Beverages,20.0,345.57,0.2,Net Banking,Direct Sales,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD111823,2025-12-07,2025-12-11,C3987,Karthik Mohan,karthik.mohan39@outlook.com,9097153817,Chennai,,,15.0,235.0,0.0,Cash,Wholesaler,Delivered,5.0,Cash,False,False,missing_product
+ORD105533,2025-08-31,2025-09-05,C1760,Harish Pandian,harish.pandian8@yahoo.com,8907412619,Coimbatore,Wheat Flour,Grocery,0.0,54.36,0.1,Cash,Wholesaler,Delivered,3.0,Cash,False,False,invalid_quantity
+ORD108476,,2024-02-11,C1524,Deepa Kumar,deepa.kumar61@yahoo.com,8996424013,Madurai,Cooking Oil,Grocery,3.0,158.41,0.0,Card,Direct Sales,Pending,5.0,Online,False,False,missing_or_invalid_order_date
+ORD106501,2024-06-10,2024-06-14,C2651,Kavya Kumar,kavya.kumar23@outlook.com,6831174647,Vellore,Floor Cleaner,Household,,137.41,0.0,Cash,Direct Sales,Shipped,4.0,Cash,False,False,missing_quantity
+ORD111342,2025-07-07,2025-07-12,C2021,Anitha Iyer,anitha.iyer40@yahoo.com,8334887668,Coimbatore,Face Wash,Personal Care,,165.52,0.1,Net Banking,Direct Sales,Delivered,,Online,False,False,missing_quantity
+ORD107767,2025-08-26,2025-08-28,C2491,Lakshmi Devi,lakshmi.devi41@yahoo.com,6617587881,Madurai,Cooking Oil,Grocery,,156.07,0.1,Cash,Direct Sales,Delivered,3.0,Cash,False,False,missing_quantity
+ORD103255,,2025-11-19,C2054,Divya Raj,divya.raj70@gmail.com,8138082818,Erode,Silk Fabric,Furnishing,4.0,602.79,0.05,UPI,Online,Delivered,2.0,Online,False,False,missing_or_invalid_order_date
+ORD102839,,2025-09-22,C1860,Manoj Iyer,manoj.iyer39@yahoo.com,8631739351,Madurai,Floor Cleaner,Household,18.0,155.83,0.0,UPI,Wholesaler,Shipped,4.0,Online,False,False,missing_or_invalid_order_date
+ORD111730,,2025-05-23,C3596,Manoj Raj,manoj.raj77@outlook.com,6196357445,Tiruchirappalli,Face Wash,Personal Care,15.0,171.55,0.1,UPI,Online,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD101961,,2024-11-03,C1096,Priya Sundar,priya.sundar97@outlook.com,6352870283,Erode,Floor Cleaner,Household,17.0,142.78,0.1,Cash,Direct Sales,Delivered,3.0,Cash,False,False,missing_or_invalid_order_date
+ORD107591,2024-04-30,2024-05-07,C3051,Priya Iyer,priya.iyer17@yahoo.com,6473042439,Chennai,Toothpaste,Personal Care,,97.99,0.05,Card,Online,Delivered,2.0,Online,False,False,missing_quantity
+ORD110028,,2025-10-12,C2080,Meena Iyer,,9727531258,Coimbatore,Fruit Juice,Beverages,3.0,112.77,0.05,UPI,Wholesaler,Cancelled,,Online,False,False,missing_or_invalid_order_date
+ORD107016,,2024-08-02,C2080,Priya Kumar,priya.kumar60@gmail.com,8158409316,Tiruchirappalli,Soap Pack,Personal Care,17.0,124.55,0.1,UPI,Wholesaler,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD104832,2024-04-04,2024-04-11,C3826,Bala Selvam,bala.selvam20@outlook.com,9295767852,Erode,Sugar,Grocery,9999.0,46.2,0.05,Cash,Wholesaler,Delivered,3.0,Cash,False,False,invalid_quantity
+ORD106186,2025-07-31,2025-08-05,C3979,Arun Devi,arun.devi96@gmail.com,8406191680,Coimbatore,Sugar,Grocery,-1.0,43.32,0.1,Cash,Direct Sales,Delivered,5.0,Cash,False,False,invalid_quantity
+ORD107631,2025-09-28,2025-09-29,C3058,Bala Selvam,bala.selvam25@gmail.com,9130062915,Erode,Sugar,Grocery,,51.4,0.15,UPI,Online,Delivered,5.0,Online,False,False,missing_quantity
+ORD109840,2025-09-24,2025-09-27,C1310,Revathi Iyer,revathi.iyer72@yahoo.com,7091062440,Chennai,Floor Cleaner,Household,9999.0,150.99,0.0,Cash,Wholesaler,Delivered,4.0,Cash,False,False,invalid_quantity
+ORD105707,2025-04-15,2025-04-22,C1322,Suresh Krishnan,suresh.krishnan74@gmail.com,6923377791,Chennai,Turmeric Powder,Grocery,,77.86,0.0,Net Banking,Direct Sales,Delivered,4.0,Online,False,False,missing_quantity
+ORD102877,2024-06-08,2024-06-09,C3246,Bala Krishnan,bala.krishnan13@outlook.com,7346581174,Tiruchirappalli,Detergent,Household,,238.76,0.15,UPI,Direct Sales,Delivered,5.0,Online,False,False,missing_quantity
+ORD100910,2025-08-17,2025-08-18,C3488,Vijay Pandian,vijay.pandian88@gmail.com,9773531366,Tiruchirappalli,Fruit Juice,Beverages,,115.44,0.0,Cash,Wholesaler,Shipped,5.0,Cash,False,False,missing_quantity
+ORD108698,2024-09-19,2024-09-25,C3240,Nithya Selvam,nithya.selvam26@outlook.com,8436037640,Chennai,Wheat Flour,Grocery,-5.0,52.0,0.1,Card,Online,Delivered,4.0,Online,False,False,invalid_quantity
+ORD108302,,2025-08-01,C3580,Gowtham Krishnan,gowtham.krishnan44@gmail.com,9433285414,Erode,Cooking Oil,Grocery,3.0,164.03,0.0,UPI,Online,Delivered,1.0,Online,False,False,missing_or_invalid_order_date
+ORD100354,2025-07-14,2025-07-15,C2031,Nithya Kumar,nithya.kumar85@yahoo.com,6810771776,Chennai,Floor Cleaner,Household,,143.21,0.15,Card,Direct Sales,Delivered,5.0,Online,False,False,missing_quantity
+ORD111536,2024-01-21,2024-01-26,C2128,Divya Nathan,divya.nathan59@outlook.com,7354178230,Madurai,Soap Pack,Personal Care,,125.15,0.15,Card,Online,Delivered,,Online,False,False,missing_quantity
+ORD100897,2024-11-08,2024-11-14,C2110,Sowmya Pandian,sowmya.pandian85@yahoo.com,6089827105,Tiruchirappalli,Carpet Roll,Furnishing,,857.63,0.1,UPI,Online,Delivered,4.0,Online,False,False,missing_quantity
+ORD108994,,2025-08-22,C3195,Deepa Nathan,deepa.nathan73@outlook.com,7388376693,Coimbatore,Plastic Mat,Household,1.0,189.73,0.1,Cash,Online,Delivered,2.0,Cash,False,False,missing_or_invalid_order_date
+ORD104030,2024-01-03,2024-01-08,C2391,Sowmya Raj,sowmya.raj79@outlook.com,8844085815,Chennai,Shampoo,Personal Care,,213.23,0.1,Net Banking,Wholesaler,Delivered,4.0,Online,False,False,missing_quantity
+ORD103914,2024-09-26,2024-10-01,C2668,Vijay Raj,vijay.raj70@outlook.com,9097436964,Vellore,Fruit Juice,Beverages,9999.0,106.19,0.05,Net Banking,Direct Sales,Delivered,5.0,Online,False,False,invalid_quantity
+ORD106422,2024-06-09,2024-06-14,C2832,Sowmya Mohan,sowmya.mohan41@outlook.com,9248408666,Vellore,Silk Fabric,Furnishing,,637.84,0.2,UPI,Online,Delivered,4.0,Online,False,False,missing_quantity
+ORD103279,2025-05-18,2025-05-22,C3252,Sowmya Nathan,sowmya.nathan29@outlook.com,8976364644,Chennai,Cola 2L,Beverages,9999.0,97.67,0.2,UPI,Direct Sales,Delivered,5.0,Online,False,False,invalid_quantity
+ORD109972,2024-01-07,2024-01-14,C3064,Anitha Devi,anitha.devi37@yahoo.com,8791934478,Coimbatore,Soap Pack,Personal Care,,124.82,0.0,Cash,Direct Sales,Delivered,5.0,Cash,False,False,missing_quantity
+ORD111202,2024-08-09,2024-08-11,C2831,Meena Pandian,meena.pandian80@outlook.com,6786426163,Chennai,Wheat Flour,Grocery,9999.0,53.6,0.0,Card,Direct Sales,Delivered,5.0,Online,False,False,invalid_quantity
+ORD102835,,2024-08-09,C2248,Manoj Devi,manoj.devi97@yahoo.com,6814946912,Coimbatore,Shampoo,Personal Care,7.0,192.43,0.15,Cash,Direct Sales,Delivered,1.0,Cash,False,False,missing_or_invalid_order_date
+ORD110029,2024-04-26,2024-05-01,C3148,Naveen Selvam,naveen.selvam46@yahoo.com,6293698581,Tiruchirappalli,Silk Fabric,Furnishing,0.0,639.62,0.1,Cash,Direct Sales,Delivered,5.0,Cash,False,False,invalid_quantity
+ORD111605,2025-03-10,2025-03-14,C3787,Deepa Pandian,deepa.pandian45@yahoo.com,7459517264,Madurai,Fruit Juice,Beverages,,110.56,0.05,Cash,Direct Sales,Delivered,2.0,Cash,True,False,missing_quantity
+ORD111000,2025-12-14,2025-12-15,C1872,Anitha Sundar,anitha.sundar52@gmail.com,,Tirunelveli,Green Tea,Beverages,,264.94,0.15,UPI,Online,Delivered,5.0,Online,False,False,missing_quantity
+ORD100749,2024-01-16,2024-01-22,C1482,Meena Devi,meena.devi97@yahoo.com,6094191699,Coimbatore,Silk Fabric,Furnishing,-1.0,664.57,0.05,UPI,Wholesaler,Delivered,4.0,Online,False,False,invalid_quantity
+ORD101525,2025-06-23,2025-06-24,C1678,Gowtham Devi,,9226056833,Tiruchirappalli,,,8.0,170.29,0.05,Card,Direct Sales,Delivered,5.0,Online,False,False,missing_product
+ORD107705,2024-04-14,2024-04-18,C1443,Harish Devi,harish.devi6@gmail.com,6603999366,Madurai,Sugar,Grocery,-1.0,50.62,0.1,UPI,Direct Sales,Shipped,4.0,Online,False,False,invalid_quantity
+ORD106441,2024-02-19,2024-02-20,C3673,Harish Raj,harish.raj90@gmail.com,8897621135,Salem,Groundnut Oil,Grocery,-1.0,195.41,0.1,Card,Online,Delivered,4.0,Online,False,False,invalid_quantity
+ORD110934,2024-07-13,2024-07-15,C1066,Deepa Devi,deepa.devi35@outlook.com,8525785086,Chennai,Cooking Oil,Grocery,-5.0,163.63,0.0,UPI,Online,Shipped,3.0,Online,False,False,invalid_quantity
+ORD106171,,2024-09-14,C3530,Ravi Selvam,ravi.selvam65@gmail.com,7753578455,Tirunelveli,Turmeric Powder,Grocery,20.0,90.82,0.05,Net Banking,Direct Sales,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD111306,2025-03-07,2025-03-12,C1362,Anitha Selvam,anitha.selvam91@yahoo.com,7520525624,Vellore,Silk Fabric,Furnishing,,616.6,0.0,Cash,Direct Sales,Delivered,5.0,Cash,False,False,missing_quantity
+ORD106126,2025-10-22,2025-10-24,C1036,Suresh Selvam,suresh.selvam20@outlook.com,9614996626,Vellore,Silk Fabric,Furnishing,,614.36,0.2,Cash,Direct Sales,Delivered,1.0,Cash,False,False,missing_quantity
+ORD107850,2025-08-02,2025-08-04,UNKNOWN,Nithya Kumar,nithya.kumar7@yahoo.com,9284703683,Chennai,Turmeric Powder,Grocery,9999.0,84.86,0.05,Card,Direct Sales,Delivered,4.0,Online,False,False,invalid_quantity
+ORD106628,2024-09-02,2024-09-07,C2286,Meena Pandian,meena.pandian13@outlook.com,8250770388,Vellore,Wheat Flour,Grocery,,49.73,0.0,Cash,Online,Delivered,4.0,Cash,False,False,missing_quantity
+ORD103108,2024-05-08,2024-05-14,C3025,Nithya Pandian,nithya.pandian90@yahoo.com,8579199855,Chennai,Detergent,Household,9999.0,244.31,0.0,UPI,Online,Delivered,3.0,Online,False,False,invalid_quantity
+ORD106518,,2025-11-14,C3770,Vijay Kumar,vijay.kumar74@outlook.com,9162794842,Chennai,Silk Fabric,Furnishing,19.0,589.27,0.0,Net Banking,Online,Delivered,1.0,Online,False,False,missing_or_invalid_order_date
+ORD106277,2024-03-23,2024-03-24,C2565,Harish Raj,harish.raj2@yahoo.com,7175645184,Chennai,,,17.0,113.62,0.1,Card,Direct Sales,Delivered,4.0,Online,False,False,missing_product
+ORD100526,2024-11-27,2024-11-30,C3434,Vijay Krishnan,vijay.krishnan60@yahoo.com,6205811430,Coimbatore,Detergent,Household,,220.92,0.1,Card,Online,Delivered,5.0,Online,False,False,missing_quantity
+ORD103342,2025-11-28,2025-11-29,C3253,Harish Iyer,harish.iyer14@yahoo.com,6084966533,Coimbatore,Carpet Roll,Furnishing,,1013.86,0.15,Card,Direct Sales,Delivered,1.0,Online,False,False,missing_quantity
+ORD109441,2024-10-05,2024-10-09,C1546,Lakshmi Selvam,,8974258657,Coimbatore,Wheat Flour,Grocery,,56.59,0.0,UPI,Direct Sales,Delivered,4.0,Online,False,False,missing_quantity
+ORD109669,2025-12-02,2025-12-09,C3637,Naveen Kumar,naveen.kumar82@gmail.com,8629636026,Coimbatore,Turmeric Powder,Grocery,,82.16,0.1,Cash,Online,Delivered,,Cash,False,False,missing_quantity
+ORD108019,2025-10-05,2025-10-08,C2256,Suresh Iyer,suresh.iyer85@gmail.com,7543685532,Coimbatore,Soap Pack,Personal Care,,127.69,0.15,Cash,Direct Sales,Delivered,2.0,Cash,False,False,missing_quantity
+ORD109624,2025-06-18,,C3563,Suresh Raj,suresh.raj97@yahoo.com,7514857347,Tiruchirappalli,Coffee Powder,Beverages,,308.58,0.0,UPI,Wholesaler,Delivered,4.0,Online,False,False,missing_quantity
+ORD100367,2025-08-30,2025-09-06,C3892,Gowtham Pandian,gowtham.pandian84@gmail.com,7148447616,Coimbatore,Turmeric Powder,Grocery,,80.0,0.1,Net Banking,Direct Sales,Delivered,4.0,Online,False,False,missing_quantity
+ORD111521,,2025-02-08,C2456,Anitha Pandian,anitha.pandian65@yahoo.com,8001997494,Salem,Carpet Roll,Furnishing,11.0,949.86,0.05,UPI,Wholesaler,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD111012,2024-06-05,2024-06-10,C1754,Anitha Nathan,anitha.nathan17@outlook.com,7033223732,Coimbatore,Plastic Mat,Household,0.0,197.03,0.0,Card,Online,Delivered,2.0,Online,False,False,invalid_quantity
+ORD101742,2024-10-28,2024-11-01,C2517,Suresh Mohan,suresh.mohan79@outlook.com,7038696381,Madurai,Cooking Oil,Grocery,9999.0,170.12,0.15,Net Banking,Direct Sales,Delivered,5.0,Online,False,False,invalid_quantity
+ORD110893,2024-08-09,2024-08-13,C1759,Harish Pandian,harish.pandian59@gmail.com,9012838205,Salem,Green Tea,Beverages,16.0,244.73,1.2,Net Banking,Direct Sales,Delivered,3.0,Online,False,False,invalid_discount
+ORD109456,2025-03-25,2025-03-31,C1957,Arun Mohan,arun.mohan15@yahoo.com,6966818962,Madurai,Carpet Roll,Furnishing,,1002.69,0.0,Cash,Direct Sales,Delivered,4.0,Cash,False,False,missing_quantity
+ORD106520,,2024-05-29,C2462,Nithya Krishnan,nithya.krishnan3@outlook.com,7901603695,Coimbatore,Plastic Mat,Household,6.0,176.43,0.0,UPI,Direct Sales,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD105288,2025-09-04,2025-09-10,C1201,Naveen Iyer,naveen.iyer63@gmail.com,9252324400,Salem,Groundnut Oil,Grocery,-5.0,187.5,0.05,UPI,Wholesaler,Delivered,5.0,Online,False,False,invalid_quantity
+ORD100007,2024-09-20,2024-09-22,C1252,Ravi Selvam,ravi.selvam74@yahoo.com,8256703088,Salem,Toothpaste,Personal Care,,101.73,0.05,Cash,Direct Sales,Delivered,4.0,Cash,False,False,missing_quantity
+ORD105528,2025-11-28,2025-12-03,C1119,Harish Iyer,harish.iyer68@gmail.com,8223962760,Coimbatore,Plastic Mat,Household,,189.75,0.1,Net Banking,Online,Delivered,4.0,Online,False,False,missing_quantity
+ORD106467,2024-10-25,2024-10-29,C1831,Anitha Nathan,anitha.nathan8@outlook.com,8671049688,Erode,Carpet Roll,Furnishing,,877.11,0.05,UPI,Online,Delivered,4.0,Online,False,False,missing_quantity
+ORD110956,2025-01-15,2025-01-19,C1813,Nithya Devi,nithya.devi43@gmail.com,9647779613,Coimbatore,Shampoo,Personal Care,-1.0,195.92,0.0,Card,Direct Sales,Delivered,1.0,Online,False,False,invalid_quantity
+ORD105489,2024-04-13,2024-04-18,C2892,Divya Iyer,divya.iyer27@outlook.com,9456482517,Tirunelveli,Sugar,Grocery,0.0,50.27,0.0,Card,Wholesaler,Delivered,5.0,Online,False,False,invalid_quantity
+ORD105968,2024-11-25,2024-11-28,C2155,Ravi Krishnan,ravi.krishnan29@gmail.com,8471850831,Chennai,Silk Fabric,Furnishing,-5.0,642.34,0.1,Card,Direct Sales,Returned,5.0,Online,False,False,invalid_quantity
+ORD103167,2024-07-19,2024-07-20,C2710,Karthik Pandian,karthik.pandian95@outlook.com,6166052526,Coimbatore,,,13.0,175.74,0.1,Net Banking,Direct Sales,Shipped,4.0,Online,False,False,missing_product
+ORD107004,2024-05-14,2024-05-19,C1556,Sowmya Devi,sowmya.devi86@outlook.com,9863413445,Chennai,Sugar,Grocery,,47.28,0.05,UPI,Online,Delivered,,Online,False,False,missing_quantity
+ORD105855,2025-02-08,2025-02-09,C1550,Karthik Mohan,karthik.mohan87@gmail.com,9375768573,Erode,,,9.0,168.69,0.1,Card,Direct Sales,Delivered,4.0,Online,False,False,missing_product
+ORD111556,2025-02-11,2025-02-12,C1826,Arun Mohan,arun.mohan2@gmail.com,6737805218,Chennai,Sugar,Grocery,,51.66,0.0,Cash,Direct Sales,Delivered,5.0,Cash,False,False,missing_quantity
+ORD101204,2024-06-22,2024-06-29,C2556,Harish Sundar,harish.sundar22@outlook.com,9718989546,Vellore,Toothpaste,Personal Care,,97.02,0.05,UPI,Online,Pending,4.0,Online,False,False,missing_quantity
+ORD109147,2024-09-14,2024-09-21,C2172,Bala Iyer,bala.iyer55@yahoo.com,7515145466,Vellore,Sugar,Grocery,,52.43,0.0,Cash,Online,Delivered,2.0,Cash,False,True,missing_quantity
+ORD101366,2024-03-06,2024-03-13,C2442,Suresh Nathan,suresh.nathan75@outlook.com,7984945330,Madurai,Turmeric Powder,Grocery,9999.0,79.38,0.0,UPI,Online,Delivered,3.0,Online,False,False,invalid_quantity
+ORD101705,2025-04-13,2025-04-14,C3638,Revathi Kumar,revathi.kumar70@outlook.com,7729812709,Tirunelveli,Coffee Powder,Beverages,,340.64,0.0,Card,Online,Delivered,5.0,Online,False,False,missing_quantity
+ORD109062,,2024-03-31,C1007,Naveen Selvam,naveen.selvam90@yahoo.com,9080542178,Tirunelveli,Soap Pack,Personal Care,4.0,121.07,0.0,Cash,Direct Sales,Shipped,2.0,Cash,False,False,missing_or_invalid_order_date
+ORD109532,2025-11-18,2025-11-22,C3352,Vijay Krishnan,vijay.krishnan23@gmail.com,7240115152,Salem,Shampoo,Personal Care,,193.02,0.15,UPI,Wholesaler,Delivered,3.0,Online,False,False,missing_quantity
+ORD110521,2025-08-14,2025-08-15,C1887,Priya Raj,priya.raj96@gmail.com,7067392010,Chennai,Toothpaste,Personal Care,,88.58,0.0,Card,Online,Delivered,5.0,Online,False,False,missing_quantity
+ORD109440,,2024-08-24,C1978,Ravi Selvam,ravi.selvam34@gmail.com,,Tirunelveli,Wheat Flour,Grocery,10.0,50.05,0.05,UPI,Online,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD110447,2025-07-17,2025-07-23,C1865,Suresh Krishnan,suresh.krishnan2@yahoo.com,8564571859,Tiruchirappalli,Rubber Mat,Household,,202.6,0.05,UPI,Online,Pending,5.0,Online,False,False,missing_quantity
+ORD104681,2024-10-06,2024-10-12,C2531,Ravi Mohan,ravi.mohan5@outlook.com,9409058388,Coimbatore,Silk Fabric,Furnishing,,682.37,0.0,Cash,Direct Sales,Delivered,2.0,Cash,False,False,missing_quantity
+ORD106732,2025-09-01,2025-09-02,C2312,Naveen Devi,naveen.devi67@outlook.com,7042504646,Vellore,Face Wash,Personal Care,-1.0,174.8,0.0,Card,Online,Delivered,4.0,Online,True,False,invalid_quantity
+ORD105712,2025-08-21,2025-08-25,C3211,Nithya Nathan,nithya.nathan62@gmail.com,6791469578,Vellore,Cooking Oil,Grocery,,147.05,0.05,Net Banking,Direct Sales,Delivered,5.0,Online,False,False,missing_quantity
+ORD102364,,2024-02-07,C3197,Manoj Kumar,manoj.kumar44@yahoo.com,9012610221,Chennai,Fruit Juice,Beverages,18.0,111.18,0.05,Card,Direct Sales,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD103512,2024-07-17,2024-07-22,C1866,Lakshmi Iyer,lakshmi.iyer47@outlook.com,8175448480,Coimbatore,Rubber Mat,Household,,209.01,0.0,UPI,Wholesaler,Delivered,5.0,Online,False,False,missing_quantity
+ORD103141,2025-12-20,2025-12-26,C2637,Deepa Mohan,deepa.mohan25@outlook.com,6237505088,Chennai,Wheat Flour,Grocery,-5.0,56.62,0.15,Net Banking,Wholesaler,Delivered,4.0,Online,False,False,invalid_quantity
+ORD104212,2025-12-21,2025-12-23,C1094,Anitha Sundar,anitha.sundar93@gmail.com,6007968328,Chennai,Wheat Flour,Grocery,-5.0,46.83,0.05,Card,Direct Sales,Shipped,4.0,Online,False,False,invalid_quantity
+ORD104043,2025-09-15,2025-09-17,UNKNOWN,Manoj Kumar,manoj.kumar23@outlook.com,6926751709,Salem,Rubber Mat,Household,-5.0,226.98,0.0,UPI,Online,Delivered,4.0,Online,False,False,invalid_quantity
+ORD106206,2031-05-14,,C3997,Vijay Devi,vijay.devi97@gmail.com,8403907239,Tirunelveli,Cola 2L,Beverages,,88.41,0.0,Net Banking,Direct Sales,Delivered,3.0,Online,False,False,order_date_out_of_range
+ORD110877,2025-01-14,2025-01-21,C3908,Sowmya Pandian,sowmya.pandian49@gmail.com,8276893376,Chennai,Detergent,Household,,209.75,0.15,UPI,Direct Sales,Delivered,,Online,False,False,missing_quantity
+ORD109618,2024-10-10,2024-10-12,C1143,Lakshmi Pandian,lakshmi.pandian24@outlook.com,8207510572,Chennai,Wheat Flour,Grocery,,48.97,0.05,UPI,Online,Delivered,3.0,Online,False,False,missing_quantity
+ORD108394,,2024-08-31,C1356,Lakshmi Devi,lakshmi.devi78@yahoo.com,9505529151,Vellore,Carpet Roll,Furnishing,7.0,995.13,0.15,Cash,Direct Sales,Delivered,4.0,Cash,False,False,missing_or_invalid_order_date
+ORD107499,2025-01-14,2025-01-21,C3556,Gowtham Pandian,gowtham.pandian18@outlook.com,9747600358,Tiruchirappalli,Cotton Fabric,Furnishing,0.0,322.83,0.1,UPI,Direct Sales,Delivered,5.0,Online,False,False,invalid_quantity
+ORD103347,2024-06-09,2024-06-16,C2589,Kavya Selvam,kavya.selvam14@yahoo.com,6263541996,Chennai,Rubber Mat,Household,0.0,234.67,0.15,Cash,Wholesaler,Delivered,,Cash,False,False,invalid_quantity
+ORD106222,2025-05-07,2025-05-11,C1494,Suresh Selvam,suresh.selvam89@gmail.com,6632517677,Erode,Toothpaste,Personal Care,,98.98,0.0,Cash,Direct Sales,Shipped,4.0,Cash,False,False,missing_quantity
+ORD108028,2025-12-07,2025-12-10,C2961,Karthik Mohan,karthik.mohan85@gmail.com,6890505876,Coimbatore,Wheat Flour,Grocery,,54.4,0.0,Cash,Direct Sales,Shipped,5.0,Cash,False,False,missing_quantity
+ORD101566,2025-05-28,2025-06-03,C1266,Sowmya Iyer,sowmya.iyer71@yahoo.com,7154510755,Madurai,,,20.0,136.1,0.1,Cash,Direct Sales,Delivered,4.0,Cash,False,False,missing_product
+ORD101037,,2025-04-28,C1674,Karthik Mohan,karthik.mohan67@yahoo.com,7104040122,Chennai,Plastic Mat,Household,12.0,188.59,0.15,UPI,Online,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD102437,,2025-12-17,C3697,Sowmya Krishnan,sowmya.krishnan62@yahoo.com,7317262928,Chennai,Toothpaste,Personal Care,20.0,100.67,0.1,Cash,Online,Returned,3.0,Cash,False,False,missing_or_invalid_order_date
+ORD106645,,2025-04-22,C2495,Meena Selvam,meena.selvam10@outlook.com,7716844233,Salem,Cola 2L,Beverages,15.0,97.11,0.0,Card,Direct Sales,Delivered,5.0,Online,False,False,missing_or_invalid_order_date
+ORD110668,2024-09-14,2024-09-20,C1350,Naveen Pandian,naveen.pandian19@gmail.com,7885678108,Erode,Wheat Flour,Grocery,8.0,51.94,1.2,Cash,Direct Sales,Shipped,5.0,Cash,False,False,invalid_discount
+ORD104890,2024-12-24,,C1430,Kavya Devi,kavya.devi15@yahoo.com,8895363877,Coimbatore,Green Tea,Beverages,,249.16,0.1,UPI,Online,Delivered,4.0,Online,False,False,missing_quantity
+ORD101120,,2025-01-21,C3088,Arun Iyer,arun.iyer47@outlook.com,9480755161,Tirunelveli,Plastic Mat,Household,4.0,176.37,0.1,Cash,Direct Sales,Delivered,5.0,Cash,False,False,missing_or_invalid_order_date
+ORD102517,2031-05-14,,C2110,Manoj Kumar,manoj.kumar35@gmail.com,9562957187,Coimbatore,Shampoo,Personal Care,14.0,195.84,0.0,Net Banking,Direct Sales,Delivered,3.0,Online,False,False,order_date_out_of_range
+ORD107189,2024-12-13,2024-12-20,C2640,Vijay Nathan,vijay.nathan77@gmail.com,7241367048,Tirunelveli,Plastic Mat,Household,,189.11,0.0,Cash,Online,Delivered,4.0,Cash,False,False,missing_quantity
+ORD106733,2024-08-31,2024-09-06,C2742,Deepa Iyer,deepa.iyer5@gmail.com,9642292567,Coimbatore,Toothpaste,Personal Care,17.0,101.85,1.5,UPI,Direct Sales,Delivered,5.0,Online,False,False,invalid_discount
+ORD104925,2025-06-05,,C2105,Vijay Selvam,vijay.selvam40@outlook.com,7307272957,Chennai,,,20.0,889.61,0.15,UPI,Direct Sales,Delivered,,Online,False,False,missing_product
+ORD103160,2024-02-01,2024-02-06,C3533,Priya Nathan,priya.nathan26@outlook.com,9485915945,Coimbatore,Rubber Mat,Household,,212.32,0.0,Cash,Direct Sales,Delivered,1.0,Cash,False,False,missing_quantity
+ORD100068,2024-11-29,2024-12-03,C1636,Bala Krishnan,bala.krishnan84@gmail.com,7725857802,Vellore,Carpet Roll,Furnishing,,909.87,0.2,Cash,Online,Delivered,,Cash,False,False,missing_quantity
+ORD101756,,2024-01-14,C1393,Divya Raj,divya.raj54@gmail.com,8807000968,Madurai,Turmeric Powder,Grocery,13.0,78.55,0.05,Card,Direct Sales,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD110685,2025-06-26,2025-06-29,C3143,Bala Kumar,bala.kumar94@yahoo.com,7682498162,Chennai,Coffee Powder,Beverages,9999.0,360.11,0.05,UPI,Direct Sales,Delivered,1.0,Online,False,False,invalid_quantity
+ORD111435,2025-10-17,2025-10-20,C3085,Gowtham Devi,gowtham.devi45@outlook.com,8233140681,Coimbatore,Floor Cleaner,Household,,160.09,0.1,UPI,Wholesaler,Delivered,3.0,Online,False,False,missing_quantity
+ORD105248,2025-05-13,2025-05-14,C2386,Bala Iyer,bala.iyer77@gmail.com,9654845845,Chennai,Detergent,Household,-1.0,218.51,0.05,UPI,Wholesaler,Delivered,3.0,Online,False,False,invalid_quantity
+ORD111040,2024-07-09,2024-07-11,C3862,Deepa Nathan,deepa.nathan19@yahoo.com,9640347482,Salem,Soap Pack,Personal Care,,118.91,0.05,UPI,Direct Sales,Delivered,2.0,Online,False,False,missing_quantity
+ORD111663,2024-11-06,2024-11-13,C2080,Bala Krishnan,bala.krishnan13@outlook.com,8741640688,Vellore,Groundnut Oil,Grocery,,199.06,0.2,Card,Online,Delivered,5.0,Online,False,False,missing_quantity
+ORD108367,,2024-05-24,C3677,Harish Raj,harish.raj11@yahoo.com,6050871609,Vellore,Cooking Oil,Grocery,13.0,173.36,0.1,UPI,Direct Sales,Delivered,2.0,Online,False,False,missing_or_invalid_order_date
+ORD100581,2024-12-20,2024-12-24,C1847,Harish Devi,harish.devi49@outlook.com,7152738086,Chennai,Green Tea,Beverages,-5.0,265.29,0.0,Cash,Direct Sales,Delivered,,Cash,False,False,invalid_quantity
+ORD100925,2024-08-07,2024-08-11,C1118,Deepa Mohan,deepa.mohan9@outlook.com,9609835440,Chennai,Detergent,Household,-1.0,214.78,0.0,UPI,Direct Sales,Returned,4.0,Online,False,False,invalid_quantity
+ORD100216,2025-05-06,2025-05-13,C1664,Meena Pandian,meena.pandian32@outlook.com,7874288905,Tiruchirappalli,Carpet Roll,Furnishing,-5.0,956.34,0.0,Cash,Direct Sales,Delivered,5.0,Cash,False,False,invalid_quantity
+ORD102704,2025-10-15,2025-10-19,C1272,Suresh Krishnan,suresh.krishnan65@outlook.com,7258390976,Chennai,Carpet Roll,Furnishing,,945.81,0.15,UPI,Wholesaler,Delivered,5.0,Online,False,False,missing_quantity
+ORD100793,2024-12-14,2024-12-16,C1705,Vijay Nathan,vijay.nathan84@outlook.com,8854894652,Coimbatore,Green Tea,Beverages,,264.0,0.1,Net Banking,Direct Sales,Delivered,4.0,Online,False,False,missing_quantity
+ORD102433,,2025-11-06,C1785,Nithya Devi,nithya.devi65@gmail.com,8007012747,Coimbatore,Turmeric Powder,Grocery,15.0,87.47,0.0,UPI,Direct Sales,Delivered,,Online,False,False,missing_or_invalid_order_date
+ORD106027,2024-07-09,2024-07-14,C2205,Ravi Kumar,ravi.kumar84@gmail.com,9445719226,Chennai,Toothpaste,Personal Care,-5.0,94.56,0.2,Net Banking,Direct Sales,Delivered,4.0,Online,False,False,invalid_quantity
+ORD107471,2025-03-26,2025-04-01,C2849,Manoj Devi,manoj.devi34@outlook.com,8956756422,Tirunelveli,Floor Cleaner,Household,0.0,156.87,0.1,Card,Online,Delivered,5.0,Online,False,False,invalid_quantity
+ORD102477,2024-10-24,2024-10-28,C2840,Sowmya Sundar,sowmya.sundar83@yahoo.com,7784814350,Coimbatore,Silk Fabric,Furnishing,,633.51,0.1,UPI,Online,Returned,4.0,Online,False,False,missing_quantity
+ORD102847,2031-05-14,,C2929,Vijay Mohan,vijay.mohan26@gmail.com,8228184463,Erode,Sugar,Grocery,15.0,48.88,0.0,Net Banking,Online,Delivered,4.0,Online,False,False,order_date_out_of_range
+ORD100272,2024-09-21,2024-09-23,C2482,Suresh Krishnan,suresh.krishnan13@yahoo.com,9359508337,Salem,Silk Fabric,Furnishing,,652.0,0.0,UPI,Wholesaler,Returned,,Online,False,False,missing_quantity
+ORD100306,2025-04-21,2025-04-24,C2024,Bala Iyer,bala.iyer8@outlook.com,8210384569,Tirunelveli,Turmeric Powder,Grocery,8.0,88.28,1.5,UPI,Wholesaler,Delivered,4.0,Online,False,False,invalid_discount
+ORD106677,,2025-08-25,C2257,Anitha Kumar,anitha.kumar57@gmail.com,,Tiruchirappalli,Groundnut Oil,Grocery,20.0,195.91,0.1,UPI,Direct Sales,Returned,4.0,Online,False,False,missing_or_invalid_order_date
+ORD110191,2025-09-15,2025-09-17,C1162,Kavya Pandian,kavya.pandian98@yahoo.com,9859133567,Madurai,Face Wash,Personal Care,9999.0,159.39,0.0,UPI,Online,Delivered,3.0,Online,False,False,invalid_quantity
+ORD100107,2024-01-15,2024-01-16,C3306,Revathi Selvam,revathi.selvam33@outlook.com,9882784804,Chennai,Toothpaste,Personal Care,,87.96,0.1,Card,Direct Sales,Delivered,5.0,Online,False,False,missing_quantity
+ORD109693,,2025-07-02,C3634,Revathi Kumar,revathi.kumar67@yahoo.com,6112734451,Erode,Rubber Mat,Household,12.0,232.66,0.0,Cash,Online,Delivered,2.0,Cash,False,False,missing_or_invalid_order_date
+ORD106819,2024-12-10,2024-12-17,C3753,Vijay Selvam,vijay.selvam2@yahoo.com,6580433102,Chennai,,,4.0,221.32,0.0,Net Banking,Direct Sales,Delivered,2.0,Online,False,False,missing_product
+ORD107217,2024-12-09,2024-12-10,C3811,Divya Selvam,divya.selvam85@outlook.com,8804783519,Madurai,Silk Fabric,Furnishing,,650.29,0.1,Cash,Online,Returned,5.0,Cash,False,False,missing_quantity
+ORD110474,2024-09-11,2024-09-18,C3447,Bala Pandian,bala.pandian15@gmail.com,7577057872,Vellore,Sugar,Grocery,,48.12,0.0,Net Banking,Online,Delivered,5.0,Online,False,False,missing_quantity
+ORD110275,2024-03-25,2024-04-01,C1373,Nithya Selvam,nithya.selvam73@outlook.com,9752478854,Salem,Plastic Mat,Household,,166.52,0.0,UPI,Direct Sales,Pending,3.0,Online,False,False,missing_quantity
+ORD102875,2025-03-24,2025-03-27,C1953,Nithya Kumar,nithya.kumar98@outlook.com,9074247608,Chennai,Shampoo,Personal Care,12.0,201.78,1.5,Cash,Wholesaler,Returned,,Cash,False,False,invalid_discount
+ORD108877,2024-02-04,2024-02-11,C1989,Naveen Kumar,naveen.kumar53@gmail.com,9481560289,Chennai,Groundnut Oil,Grocery,9999.0,190.0,0.15,UPI,Online,Delivered,2.0,Online,False,False,invalid_quantity
+ORD101239,2025-08-15,2025-08-18,C1551,Kavya Selvam,kavya.selvam26@gmail.com,7458461686,Madurai,Plastic Mat,Household,,192.47,0.0,Cash,Wholesaler,Delivered,2.0,Cash,False,False,missing_quantity
+ORD100482,2025-09-25,2025-09-29,C3014,Gowtham Selvam,gowtham.selvam1@yahoo.com,6338334201,Tirunelveli,Groundnut Oil,Grocery,-1.0,204.0,0.15,Card,Wholesaler,Delivered,1.0,Online,False,False,invalid_quantity
+ORD102251,2025-09-02,2025-09-03,C2492,Anitha Devi,anitha.devi30@outlook.com,6174073607,Chennai,Face Wash,Personal Care,,162.34,0.1,UPI,Direct Sales,Delivered,5.0,Online,False,False,missing_quantity
+ORD110505,2024-01-18,2024-01-23,C3024,Divya Mohan,divya.mohan31@gmail.com,8288468807,Chennai,,,14.0,201.17,0.05,UPI,Direct Sales,Shipped,3.0,Online,False,False,missing_product
+ORD103103,2024-02-14,2024-02-16,C1490,Bala Iyer,bala.iyer57@outlook.com,7666253064,Madurai,Wheat Flour,Grocery,,54.25,0.15,Cash,Direct Sales,Delivered,1.0,Cash,False,False,missing_quantity
+ORD111024,2025-06-03,2025-06-07,C2625,Karthik Pandian,karthik.pandian77@yahoo.com,7406146799,Chennai,Carpet Roll,Furnishing,,878.65,0.15,Net Banking,Wholesaler,Pending,5.0,Online,False,False,missing_quantity
+ORD107879,2025-02-09,2025-02-12,C3918,Ravi Pandian,ravi.pandian66@yahoo.com,9396483626,Vellore,,,4.0,916.67,0.05,UPI,Direct Sales,Delivered,4.0,Online,False,False,missing_product
+ORD108986,2025-01-16,2025-01-19,C2571,Meena Devi,meena.devi51@outlook.com,8217409843,Salem,Cola 2L,Beverages,0.0,96.5,0.1,Card,Direct Sales,Returned,3.0,Online,False,False,invalid_quantity
+ORD100248,,2025-07-05,C1111,Suresh Iyer,suresh.iyer79@outlook.com,8312022286,Chennai,Fruit Juice,Beverages,14.0,112.56,0.0,Cash,Online,Delivered,5.0,Cash,False,False,missing_or_invalid_order_date
+ORD105226,2024-04-05,2024-04-09,C1303,Naveen Kumar,naveen.kumar54@gmail.com,6271213544,Chennai,Turmeric Powder,Grocery,,81.49,0.2,Cash,Online,Delivered,3.0,Cash,False,False,missing_quantity
+ORD102649,2025-12-04,2025-12-10,C1772,Deepa Krishnan,deepa.krishnan33@outlook.com,6094452074,Coimbatore,Turmeric Powder,Grocery,0.0,87.46,0.05,UPI,Direct Sales,Delivered,5.0,Online,False,False,invalid_quantity
+ORD108727,,2025-08-06,C2885,Gowtham Krishnan,gowtham.krishnan2@outlook.com,8798227021,Salem,Floor Cleaner,Household,4.0,150.66,0.05,Cash,Online,Delivered,4.0,Cash,True,False,missing_or_invalid_order_date
+ORD111433,2024-05-04,2024-05-05,C3724,Ravi Krishnan,ravi.krishnan40@outlook.com,9690467812,Tiruchirappalli,Green Tea,Beverages,,251.2,0.0,UPI,Direct Sales,Delivered,3.0,Online,False,False,missing_quantity
+ORD111169,2024-01-02,2024-01-09,C1965,Priya Kumar,priya.kumar3@gmail.com,7331215972,Chennai,,,17.0,83.69,0.0,UPI,Direct Sales,Shipped,4.0,Online,False,True,missing_product
+ORD102058,2025-02-21,2025-02-23,C2808,Naveen Pandian,naveen.pandian33@outlook.com,8604165947,Chennai,Sugar,Grocery,,50.01,0.0,Cash,Direct Sales,Delivered,1.0,Cash,False,False,missing_quantity
+ORD104261,2024-09-24,2024-09-26,C1464,Sowmya Devi,sowmya.devi4@gmail.com,8878575436,Erode,Cotton Fabric,Furnishing,,338.92,0.05,UPI,Online,Delivered,4.0,Online,False,False,missing_quantity
+ORD100090,2024-12-03,2024-12-10,C1381,Kavya Mohan,kavya.mohan78@outlook.com,9414755657,Chennai,Wheat Flour,Grocery,4.0,47.49,1.2,Cash,Direct Sales,Delivered,4.0,Cash,False,False,invalid_discount
+ORD107255,,2025-09-19,C3680,Suresh Iyer,suresh.iyer93@gmail.com,9262446765,Coimbatore,Toothpaste,Personal Care,15.0,85.81,0.15,UPI,Online,Delivered,4.0,Online,False,False,missing_or_invalid_order_date
+ORD101103,2024-09-02,2024-09-03,C2675,Lakshmi Selvam,lakshmi.selvam13@outlook.com,8264180694,Chennai,Silk Fabric,Furnishing,,583.97,0.15,Cash,Online,Delivered,4.0,Cash,False,False,missing_quantity
+ORD103440,2025-12-16,2025-12-20,C1510,Anitha Nathan,anitha.nathan35@yahoo.com,7034134422,Tirunelveli,,,17.0,232.9,0.05,Cash,Direct Sales,Cancelled,,Cash,False,False,missing_product
+ORD106322,2024-08-15,2024-08-17,C1790,Nithya Krishnan,nithya.krishnan21@outlook.com,8786262846,Coimbatore,Rubber Mat,Household,,202.56,0.0,Cash,Wholesaler,Shipped,5.0,Cash,False,False,missing_quantity
+ORD102828,,2024-10-21,UNKNOWN,Meena Krishnan,meena.krishnan75@yahoo.com,8307705183,Madurai,Soap Pack,Personal Care,1.0,112.29,0.1,UPI,Direct Sales,Delivered,3.0,Online,False,False,missing_or_invalid_order_date
+ORD107038,2024-03-26,2024-03-31,C2643,Karthik Pandian,karthik.pandian98@gmail.com,7132276471,Erode,Green Tea,Beverages,,239.0,0.0,Cash,Online,Delivered,5.0,Cash,False,False,missing_quantity
+ORD100645,2025-08-19,2025-08-24,C1183,Deepa Mohan,deepa.mohan97@yahoo.com,9065471538,Chennai,,,9.0,78.2,0.05,Cash,Direct Sales,Delivered,3.0,Cash,False,False,missing_product
+ORD108452,2024-02-09,2024-02-13,C1403,Divya Devi,divya.devi76@gmail.com,6470956254,Coimbatore,Cola 2L,Beverages,,82.45,0.1,UPI,Wholesaler,Returned,3.0,Online,False,False,missing_quantity
+ORD109996,2025-01-19,2025-01-24,C3724,Revathi Devi,revathi.devi29@yahoo.com,6968649912,Madurai,,,16.0,164.0,0.0,UPI,Direct Sales,Returned,4.0,Online,False,False,missing_product
+ORD100808,,2025-09-07,C3254,Revathi Devi,revathi.devi79@outlook.com,8620839433,Tiruchirappalli,Sugar,Grocery,17.0,47.27,0.05,Card,Online,Pending,4.0,Online,False,False,missing_or_invalid_order_date
+ORD107685,2025-02-06,2025-02-10,C1201,Sowmya Mohan,sowmya.mohan33@yahoo.com,9898986693,Vellore,Toothpaste,Personal Care,9999.0,88.7,0.0,Card,Direct Sales,Delivered,1.0,Online,False,False,invalid_quantity
+ORD103282,2024-11-12,2024-11-16,C3685,Bala Kumar,bala.kumar64@outlook.com,7483824603,Tiruchirappalli,Floor Cleaner,Household,,149.29,0.0,Net Banking,Wholesaler,Delivered,5.0,Online,False,False,missing_quantity
+ORD106572,2024-04-12,2024-04-16,C1455,Meena Krishnan,meena.krishnan95@gmail.com,6261815712,Chennai,Plastic Mat,Household,,184.65,0.2,Cash,Online,Delivered,4.0,Cash,False,False,missing_quantity
+ORD100288,,2025-02-06,C2638,Gowtham Selvam,gowtham.selvam4@outlook.com,8762405247,Coimbatore,Shampoo,Personal Care,18.0,203.05,0.1,Net Banking,Direct Sales,Delivered,3.0,Online,False,False,missing_or_invalid_order_date
+ORD105737,2024-07-20,2024-07-24,C2249,Gowtham Krishnan,gowtham.krishnan57@yahoo.com,6692553404,Vellore,Detergent,Household,,244.21,0.0,Net Banking,Direct Sales,Delivered,5.0,Online,False,False,missing_quantity
+ORD107180,2024-09-24,,C2159,Naveen Nathan,naveen.nathan45@gmail.com,9885990692,Tiruchirappalli,Wheat Flour,Grocery,-5.0,51.62,0.2,Cash,Direct Sales,Returned,,Cash,False,False,invalid_quantity
+ORD102758,2024-07-10,2024-07-11,C1550,Suresh Nathan,suresh.nathan24@gmail.com,8494669828,Salem,Sugar,Grocery,,46.97,0.0,Card,Online,Delivered,4.0,Online,False,False,missing_quantity
+ORD105955,2025-03-19,2025-03-24,C1163,Kavya Krishnan,kavya.krishnan24@yahoo.com,7759927024,Coimbatore,,,20.0,92.88,0.05,Cash,Direct Sales,Pending,5.0,Cash,False,False,missing_product
+ORD104855,,2025-09-19,C1536,Deepa Iyer,deepa.iyer9@gmail.com,8351673031,Erode,Toothpaste,Personal Care,16.0,90.69,0.2,Cash,Direct Sales,Cancelled,5.0,Cash,False,False,missing_or_invalid_order_date
+ORD110985,2031-05-14,,C2605,Kavya Mohan,kavya.mohan69@yahoo.com,6932228178,Chennai,Cotton Fabric,Furnishing,15.0,309.21,0.1,UPI,Direct Sales,Delivered,3.0,Online,False,False,order_date_out_of_range
